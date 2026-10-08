@@ -673,6 +673,24 @@ H R D Y U A G Mg Ph Ph H: lợi căn
 	g. Lộ thần thông 
 		+ Tu chứng và thuần thục cả 9 tầng thiền (5 sắc giới và 4 vô sắc) trong cả 8 đề mục kasina (đất, nước, lửa, gió, xanh, vàng, đỏ, trắng)
 		+ Điều khiền tâm theo 14 phương thức (chỉ tính 4 tầng thiền sắc giới )
+		+ Điều khiển tâm theo 14 phương thức (chỉ tính 4 tầng thiền sắc giưới)
+			1. Theo thứ tự (thuận chiều) của các đề mục kasina
+			2. Theo thứ tự nghịch chiều của các đề mục kasina 
+			3. Theo thứ tự thuận và nghick chiều của các đề mục kasina
+			4. Theo thứ tự (thuận chiều) của các tầng thiền 
+			5. Theo thứ tự nghịch chiều của các tầng thiền
+			6. Theo thứ tự thuận và nghick chiều của các tầng thiền 
+			7. Nhảy bỏ băng các tâng thiền 
+			8. Nhảy bỏ băng các đề mục 
+			9. Nhảy bỏ băng các tầng thiền và các đề mục 
+			10. Sự chuyển đổi các chi thiền 
+			11. Sự chuyển đổi đối tượng 
+			12. Sự chuyển đổi các chi thiền và đối tượng 
+			13. Định nghĩa các chi thiền 
+			14. Định nghĩa đối tượng 
+		
+
+
 
 
 
@@ -739,7 +757,7 @@ Vậy lúc nào tâm thức quyết định là tâm đổng lực là thiện h
 
 
 https://www.youtube.com/playlist?list=PLQRqm44AL5iF6wKfjys7oRUFWUK3jXneN
-ryan nong lecture 37 12:39
+ryan nong lecture 37 28:41
 
 
 https://docs.google.com/presentation/d/1Ntnr6DNQCZBrlgdFYLU345xtxGlxlUfNa0dnoGxJT7s/edit?usp=sharing
