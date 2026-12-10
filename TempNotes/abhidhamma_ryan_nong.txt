@@ -727,8 +727,10 @@ Lộ tâm tử:
 		H1 V R D 5 Nh T Q D 5 Nh T Q D J1 J1 J1 J1 J1 H1 ... H1 Cu | Pa H2 ... H2 Y J2 J2 J2 J2 J2 J2 J2 (Td2 Td2) H2 
 
 	+ Ha, Hb, Hc: những tâm hữu phần 
-	+ V, R, D: 15 tâm (2 quan sát, 8 đại quả, 5 quả sắc giới), vô môn, nương vào sắc ý vật (do nghiệp tạo, không phải do tâm tạo )
-	 
+	+ V, R, D: 15 tâm (2 quan sát, 8 đại quả, 5 quả sắc giới), vô môn, nương vào sắc ý vật (do nghiệp tạo, không phải do tâm tạo ) được tạo ra tại tiểu sát-na của Ha, bắt nghiệp, nghiệp tướng hoặc thú tướng quá khứ 
+	+ 5: 
+	+ Nh: sanh lên tại nhãn môn, nương vào nhãn vật (sanh lên tại tiểu sát-na sanh của Ha, hoặc bất kỳ nhãn vật nào dang còn hiện hữu )
+	+ J1: 20 đổng lực dục giới (12 bất thiện, 8 đại thiện). Cảnh là nghiệp tướng hiện tại 
 
 		Td (tadalamana) is another way of saying Na cảnh 
 		aka TD = NA
@@ -846,7 +848,7 @@ diệt có thể sanh ra sắc pháp
 
 
 https://www.youtube.com/playlist?list=PLQRqm44AL5iF6wKfjys7oRUFWUK3jXneN
-ryan nong lecture 38 32:52
+ryan nong lecture 38 55:29
 
 
 https://docs.google.com/presentation/d/1Ntnr6DNQCZBrlgdFYLU345xtxGlxlUfNa0dnoGxJT7s/edit?usp=sharing
