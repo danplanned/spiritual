@@ -731,6 +731,14 @@ Lộ tâm tử:
 	+ 5: 
 	+ Nh: sanh lên tại nhãn môn, nương vào nhãn vật (sanh lên tại tiểu sát-na sanh của Ha, hoặc bất kỳ nhãn vật nào dang còn hiện hữu )
 	+ J1: 20 đổng lực dục giới (12 bất thiện, 8 đại thiện). Cảnh là nghiệp tướng hiện tại 
+	+ Cu: giống hệt như tâm tục sinh và hữu phần H1
+	+ Pa: 1 trong 10 tâm (2 quan sát thọ xả, 8 đại quả), bắt cảnh giống với cảnh của J1, vô môn nương vào sắc ý vật được tạo ra tại tiểu sát-na sanh của nó 
+	+ H2: giống với Pa, sanh lên 15 hoặc 16 sát na
+	+ Y: 
+	+ J2 (bhava-nikantika): 8/4 tâm tham (phàm nhân) và 4/2 tâm tham ly tà (Thánh nhân), bắt sự hiện hữu của kiếp sống hiện tại (tổ hợp của tâm, tâm sở, và sắc pháp của kiếp sống mới. Ví dụ: người này đi tục sinh với tâm đại quả 1, đổng lực này sẽ bắt tâm đại quả 1, 33 tâm sở (13 tợ tha, 20 tịnh hảo(- 3 giới phần - 2 vô lượng phần)), 3 nhóm sắc pháp (nhóm thân, nhóm sắc ý vật và nhóm giới tính))
+
+
+
 
 		Td (tadalamana) is another way of saying Na cảnh 
 		aka TD = NA
@@ -848,7 +856,7 @@ diệt có thể sanh ra sắc pháp
 
 
 https://www.youtube.com/playlist?list=PLQRqm44AL5iF6wKfjys7oRUFWUK3jXneN
-ryan nong lecture 38 55:29
+ryan nong lecture 39 39:30
 
 
 https://docs.google.com/presentation/d/1Ntnr6DNQCZBrlgdFYLU345xtxGlxlUfNa0dnoGxJT7s/edit?usp=sharing
@@ -911,9 +919,43 @@ Sắc pháp realistically is only 18
 tứ đại, tịnh sắc căn, hành cảnh, 2 sắc tính, ý vật, mạng căn, and vật thực 
 
 
-Nghiệp : những thứ mình đã làm
-nghiệp tướng : những thứ đã dùng trong việt thiện hoặc ác 
-thú tướng: 
+BA CẢNH TRONG LỘ TÂM CẬN TỬ
+
+1. Nghiệp (Kamma):
+   - Là những hành động thiện hoặc bất thiện có tác ý mà mình đã
+     thực hiện trong quá khứ bằng thân, khẩu hoặc ý.
+   - Chỉ bắt cảnh quá khứ, qua ý môn.
+
+   Ví dụ:
+   + Hành động bố thí, cúng dường.
+   + Hành động hành thiền.
+   + Hành động sát sanh.
+   + Hành động nói dối.
+
+2. Nghiệp tướng (Kamma-nimitta):
+   - Là những đối tượng, phương tiện, con người hoặc hoàn cảnh
+     có liên quan đến việc tạo nghiệp thiện hoặc bất thiện.
+   - Có thể là cảnh quá khứ hoặc hiện tại.
+
+   Ví dụ:
+   + Hoa đã dùng để cúng Phật.
+   + Y áo đã dùng để cúng dường chư Tăng.
+   + Thiền đường nơi mình từng hành thiền.
+   + Con vật mà mình đã sát hại.
+
+3. Thú tướng (Gati-nimitta):
+   - Là những hình ảnh hoặc dấu hiệu biểu thị cảnh giới
+     mà mình sắp tái sanh vào sau khi chết.
+   - Dấu hiệu về kiếp sống kế tiếp, nhưng bản thân cảnh
+     không nhất thiết là cảnh vị lai.
+
+   Ví dụ:
+   + Thấy thiên cung: cảnh giới chư Thiên.
+   + Thấy thai bào của người mẹ: cảnh giới loài người.
+   + Thấy đàn thú: cảnh giới bàng sanh.
+   + Thấy lửa địa ngục: cảnh giới địa ngục.
+   (Đây là những ví dụ trong chú giải.)
+
 
 
 Chế Định 
