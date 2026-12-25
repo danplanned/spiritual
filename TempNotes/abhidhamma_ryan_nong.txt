@@ -719,9 +719,9 @@ Lộ tâm tử:
 	1. Lộ ngũ môn (5 loại: nhãn, nhĩ, tỷ, thiệt thân, )
 		a. Có tâm tử sanh lên sau động lực 
 		Ha Hb Hc V R D 5 Nh T Q D 5 Nh T Q D J1 J1 J1 J1 J1 Cu | Pa H2 ... H2 Y J2 J2 J2 J2 J2 J2 J2 (Td Td) H2  
-		b. Có tâm tử sanh lên sau đổng lực và hữu phần
+		b. Có tâm tử sanh lên sau đổng lực và hữu phần 
 		H1 V R D 5 Nh T Q D 5 Nh T Q D J1 J1 J1 J1 J1 H1 ... H1 Cu | Pa H2 ... H2 Y J2 J2 J2 J2 J2 J2 J2 (Td Td) H2 
-		c. Có tâm tử sanh lên sau na cảnh
+		c. Có tâm tử sanh lên sau na cảnh 
 		H1 V R D 5 Nh T Q D 5 Nh T Q D J1 J1 J1 J1 J1 Td1 Td1 Cu | Pa H2 ... H2 Y J2 J2 J2 J2 J2 J2 J2 (Td2 Td2) H2 
 		d. Có tâm tử sanh lên sau na cảnh và hữu phần 
 		H1 V R D 5 Nh T Q D 5 Nh T Q D J1 J1 J1 J1 J1 H1 ... H1 Cu | Pa H2 ... H2 Y J2 J2 J2 J2 J2 J2 J2 (Td2 Td2) H2 
@@ -767,6 +767,33 @@ Lộ tâm tử:
 
 
 	2. Lộ ý môn
+	+ Dành cho phàm nhân (4 hạng: khổ, lạc vô nhân, nhị nhân, tam nhân) và Thánh hữu học (3 hạng: sơ quả, nhị quả, tam quả): 
+		+ Có 4 loại tương tự như trên 
+		+ Nếu chết từ dục giới và sanh vào sắc giới, vô sắc => không có na cảnh (Td1)
+		+ Nếu chết từ sắc giới, vô sắc và sanh vào dục giới => không có na cảnh (Td1)
+		+ Nếu chết từ sắc, vô sắc và sanh vào sắc và vô sắc => không có na cảnh (Td1)
+		+ Nếu chết từ dục giới và sanh vào dục giới => có thể có na cảnh 
+Ha Hb Hc Hd He Hf Hg Hh R D Y J1 J1 J1 J1 J1 Cu | Pa H2 ... H2 Y J2 J2 J2 J2 J2 J2 J2 (Td Td) H2 
+
+H1 V R D Y J1 J1 J1 J1 J1 H1 ... H1 Cu | Pa H2 ... H2 Y J2 J2 J2 J2 J2 J2 J2 (Td Td) H2 
+
+H1 R D Y J1 J1 J1 J1 J1 Td1 Td1 Cu | Pa H2 ... H2 Y J2 J2 J2 J2 J2 J2 J2 (Td2 Td2) H2 
+
+
+H1 R D Y J1 J1 J1 J1 J1 H1 ... H1 Cu | Pa H2 ... H2 Y J2 J2 J2 J2 J2 J2 J2 (Td2 Td2) H2 
+
+
+1. Đối tượng: 
+	a. Tái sanh vào dục giới: cảnh dục của nghiệp, nghiệp tướng hoặc thú tướng 
+	b. Tái sanh vào sắc giới: khái niệm (nghiệp tướng ) 
+	c. Tái sanh vào vô sắc: khái niệm hoặc đáo đại (nghiệp tướng) 
+2. Có 32 tâm dục giới có thể sanh lên: 54 tâm dục giới - 22 tâm (10 ngũ song thức + 3 ý giới + 9 đổng lực duy tác dục giới ) 
+	a. R, D: 19 tâm quả, vô môn, nương vào sắc ý vật (sanh lên tại tiểu sát na sanh của Ha ), bắt nghiệp, nghiệp tưogns hoặc thú tướng quá khứ làm cảnh
+	b. Y:
+	c. J1: 20 đổng lực tử dục giới (12 bất thiện + 8 đại thiện) , bắt đối tượng như được trình bày ở trên 
+
+
+	+ Dành cho vị A-la-hán
 
 
 
@@ -856,7 +883,7 @@ diệt có thể sanh ra sắc pháp
 
 
 https://www.youtube.com/playlist?list=PLQRqm44AL5iF6wKfjys7oRUFWUK3jXneN
-ryan nong lecture 39 39:30
+ryan nong lecture 40
 
 
 https://docs.google.com/presentation/d/1Ntnr6DNQCZBrlgdFYLU345xtxGlxlUfNa0dnoGxJT7s/edit?usp=sharing
