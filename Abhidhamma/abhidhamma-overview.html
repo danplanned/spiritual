@@ -1,0 +1,2137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Theravāda Abhidhamma study notes: four ultimate realities, nine chapters of the Abhidhammattha Saṅgaha, and a recommended study sequence."
+    />
+    <title>General Overview of Abhidhamma | Vi Diệu Pháp Notes</title>
+    <style>
+      :root {
+        --bg: #f8f5ee;
+        --paper: #fffdf8;
+        --ink: #302b25;
+        --muted: #746b61;
+        --accent: #8b6335;
+        --dark: #584024;
+        --line: #e5ddcf;
+        --soft: #f3e9d7;
+        --blue: #537d96;
+        --green: #65856a;
+        --gold: #a77a43;
+        --purple: #8b75aa;
+        --radius: 15px;
+        --shadow: 0 4px 22px rgba(63, 45, 24, 0.055);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 22px;
+      }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--bg);
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Arial,
+          sans-serif;
+        line-height: 1.65;
+        font-size: 16px;
+      }
+      a {
+        color: var(--dark);
+        text-underline-offset: 3px;
+      }
+      a:hover {
+        color: var(--accent);
+      }
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #a8773a;
+        outline-offset: 3px;
+      }
+      .hero {
+        background: linear-gradient(120deg, #3c2b1d, #775332 70%, #9d7349);
+        color: #fff8ed;
+        padding: 56px 24px 48px;
+        border-bottom: 5px solid #c4a06d;
+      }
+      .hero-inner {
+        max-width: 1260px;
+        margin: auto;
+      }
+      .eyebrow {
+        text-transform: uppercase;
+        font-weight: 700;
+        font-size: 0.75rem;
+        letter-spacing: 0.16em;
+        color: #ecd7b5;
+      }
+      .hero h1 {
+        font:
+          700 clamp(2rem, 4vw, 3.5rem)/1.15 Georgia,
+          "Times New Roman",
+          serif;
+        margin: 10px 0;
+      }
+      .hero .subtitle {
+        font-size: clamp(1.05rem, 2vw, 1.4rem);
+        margin: 6px 0;
+        color: #f2ddba;
+      }
+      .hero p {
+        max-width: 820px;
+        margin: 17px 0 0;
+        color: #f7eadd;
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: 245px minmax(0, 1fr);
+        gap: 28px;
+        max-width: 1260px;
+        padding: 28px 24px 60px;
+        margin: auto;
+      }
+      .toc {
+        align-self: start;
+        position: sticky;
+        top: 20px;
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 18px;
+        box-shadow: var(--shadow);
+        max-height: calc(100vh - 40px);
+        overflow: auto;
+      }
+      .toc h2 {
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.13em;
+        color: var(--accent);
+        margin: 0 0 10px;
+      }
+      .toc a {
+        display: block;
+        text-decoration: none;
+        padding: 6px 8px;
+        border-radius: 6px;
+        font-size: 0.88rem;
+        line-height: 1.4;
+        margin: 2px 0;
+      }
+      .toc a:hover,
+      .toc a:focus {
+        background: var(--soft);
+      }
+      .toc a.active {
+        background: var(--soft);
+        font-weight: 650;
+        color: var(--dark);
+        border-left: 3px solid var(--accent);
+        padding-left: 5px;
+      }
+      main {
+        min-width: 0;
+      }
+      .section {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: clamp(20px, 3vw, 33px);
+        margin: 0 0 24px;
+        box-shadow: var(--shadow);
+        scroll-margin-top: 24px;
+      }
+      h2 {
+        font:
+          700 clamp(1.42rem, 2.5vw, 1.9rem)/1.22 Georgia,
+          "Times New Roman",
+          serif;
+        color: var(--dark);
+        margin: 0 0 17px;
+      }
+      h3 {
+        font-size: 1.17rem;
+        line-height: 1.4;
+        color: var(--dark);
+        margin: 25px 0 8px;
+      }
+      h4 {
+        font-size: 1rem;
+        margin: 18px 0 6px;
+        color: var(--dark);
+      }
+      p {
+        margin: 9px 0 15px;
+      }
+      ul,
+      ol {
+        padding-left: 1.45rem;
+        margin: 8px 0 15px;
+      }
+      li {
+        margin: 5px 0;
+      }
+      strong {
+        font-weight: 700;
+      }
+      .muted,
+      small {
+        color: var(--muted);
+      }
+      .term {
+        color: var(--accent);
+        font-weight: 700;
+      }
+      .note {
+        background: var(--soft);
+        border-left: 4px solid #bd9357;
+        border-radius: 0 9px 9px 0;
+        padding: 12px 15px;
+        margin: 16px 0;
+      }
+      .note p {
+        margin: 0;
+      }
+      .note.green {
+        background: #edf4ec;
+        border-color: var(--green);
+      }
+      .note.blue {
+        background: #eef4f7;
+        border-color: var(--blue);
+      }
+      .note.purple {
+        background: #f4eff8;
+        border-color: var(--purple);
+      }
+      .table-wrap {
+        overflow-x: auto;
+        margin: 15px 0 20px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        min-width: 410px;
+        font-size: 0.95rem;
+        text-align: left;
+      }
+      th {
+        background: #eadbc6;
+        color: #533b22;
+        line-height: 1.4;
+        text-align: left;
+        font-weight: 700;
+      }
+      td,
+      th {
+        padding: 11px 13px;
+        vertical-align: top;
+        border-bottom: 1px solid var(--line);
+      }
+      tbody tr:nth-child(even) {
+        background: #fcf9f3;
+      }
+      tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      .total td {
+        font-weight: 700;
+        background: var(--soft);
+      }
+      .diagram {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: #faf7f0;
+        padding: 18px;
+        margin: 19px 0;
+      }
+      .node {
+        border-radius: 9px;
+        padding: 12px;
+        text-align: center;
+        background: #fffdf8;
+        border: 1px solid var(--line);
+      }
+      .node.primary {
+        background: var(--dark);
+        color: #fff7e9;
+        border-color: var(--dark);
+      }
+      .node.primary small {
+        color: #eddbbd;
+      }
+      .node b {
+        display: block;
+      }
+      .node small {
+        display: block;
+        line-height: 1.45;
+        margin-top: 4px;
+      }
+      .arrows {
+        text-align: center;
+        font-size: 22px;
+        line-height: 1.25;
+        color: #a7865f;
+        padding: 4px;
+      }
+      .grid {
+        display: grid;
+        gap: 12px;
+      }
+      .grid.two {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .grid.three {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .grid.four {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      .reality {
+        border: 1px solid var(--line);
+        background: var(--paper);
+        border-top: 4px solid var(--tone);
+        border-radius: 9px;
+        padding: 13px;
+      }
+      .reality .name {
+        font-weight: bold;
+        color: var(--tone);
+      }
+      .reality .count {
+        font-family: Georgia, serif;
+        font-size: 2.05rem;
+        font-weight: 700;
+        line-height: 1.25;
+        color: var(--tone);
+      }
+      .reality small {
+        display: block;
+      }
+      .bar-row {
+        margin: 12px 0;
+      }
+      .bar-label {
+        display: flex;
+        justify-content: space-between;
+        gap: 14px;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      .track {
+        height: 12px;
+        background: #e8e2d9;
+        border-radius: 20px;
+        overflow: hidden;
+        margin-top: 6px;
+      }
+      .fill {
+        height: 100%;
+        width: var(--width);
+        background: var(--tone);
+        border-radius: 20px;
+      }
+      .stacked {
+        display: flex;
+        overflow: hidden;
+        border-radius: 8px;
+        height: 32px;
+        margin: 14px 0;
+      }
+      .stacked div {
+        background: var(--tone);
+        color: white;
+        text-align: center;
+        font-weight: bold;
+        flex: var(--n);
+        font-size: 0.85rem;
+        display: grid;
+        place-content: center;
+      }
+      .legend {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 7px;
+        font-size: 0.89rem;
+      }
+      .dot {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--tone);
+        margin-right: 6px;
+      }
+      .flow {
+        display: grid;
+        gap: 6px;
+        max-width: 620px;
+        margin: 18px auto;
+      }
+      .flow .node {
+        padding: 9px;
+      }
+      .flow .node.highlight {
+        background: #e7f0e4;
+        border-color: #b8cfb2;
+      }
+      .chain {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 9px;
+        counter-reset: chain;
+      }
+      .chain .node {
+        text-align: left;
+        position: relative;
+        min-height: 92px;
+      }
+      .chain .node::before {
+        counter-increment: chain;
+        content: counter(chain);
+        display: block;
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 700;
+      }
+      .chain .node b {
+        font-size: 0.92rem;
+      }
+      .chapter-map {
+        display: grid;
+        gap: 10px;
+      }
+      .group {
+        border-left: 4px solid var(--tone);
+        padding: 13px 15px;
+        background: var(--paper);
+        border-radius: 6px;
+      }
+      .group b {
+        color: var(--tone);
+      }
+      .group ul {
+        margin: 7px 0 0;
+        padding-left: 18px;
+      }
+      .chapter {
+        border-top: 1px solid var(--line);
+        padding-top: 20px;
+        margin-top: 24px;
+      }
+      .chapter h3 {
+        margin-top: 0;
+      }
+      .question {
+        font-weight: 600;
+        color: var(--dark);
+        margin: 12px 0 0;
+        background: #f2ece2;
+        border-radius: 8px;
+        padding: 9px 12px;
+      }
+      .ref {
+        font-size: 0.92rem;
+        overflow-wrap: anywhere;
+      }
+      .back {
+        position: fixed;
+        right: 22px;
+        bottom: 22px;
+        display: grid;
+        place-items: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        border: 1px solid #b18b5c;
+        background: #6f4f2d;
+        color: white;
+        text-decoration: none;
+        font-size: 24px;
+        box-shadow: 0 4px 12px #49301c35;
+        z-index: 10;
+      }
+      .back:hover {
+        background: #9b7448;
+        color: white;
+      }
+      .footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+        padding: 0 24px 28px;
+      }
+      .skip {
+        position: absolute;
+        left: -9999px;
+      }
+      .skip:focus {
+        left: 24px;
+        top: 12px;
+        z-index: 99;
+        background: white;
+        padding: 10px;
+      }
+      .mobile-index {
+        display: none;
+      }
+      @media (max-width: 930px) {
+        .layout {
+          grid-template-columns: 1fr;
+        }
+        .toc {
+          position: static;
+          max-height: none;
+        }
+        .toc nav {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .toc h2 {
+          margin-bottom: 7px;
+        }
+        .section {
+          scroll-margin-top: 0;
+        }
+        .grid.four {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 530px) {
+        body {
+          font-size: 15px;
+        }
+        .hero {
+          padding: 38px 17px 32px;
+        }
+        .layout {
+          padding: 15px 12px 50px;
+          gap: 14px;
+        }
+        .section {
+          padding: 17px 15px;
+          margin-bottom: 15px;
+        }
+        .grid.three,
+        .chain {
+          grid-template-columns: 1fr;
+        }
+        .toc {
+          padding: 13px;
+        }
+        .toc a {
+          padding: 6px 3px;
+        }
+        .legend {
+          grid-template-columns: 1fr;
+        }
+        .back {
+          width: 43px;
+          height: 43px;
+          bottom: 13px;
+          right: 13px;
+        }
+        .diagram {
+          padding: 12px;
+        }
+        .grid.two,
+        .grid.four {
+          gap: 8px;
+        }
+        .reality {
+          padding: 10px;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+          font-size: 10pt;
+        }
+        .hero {
+          background: white !important;
+          color: #222;
+          border-bottom: 2px solid #8b6335;
+          padding: 15px 0;
+        }
+        .hero .eyebrow,
+        .hero .subtitle,
+        .hero p {
+          color: #222;
+        }
+        .layout {
+          display: block;
+          max-width: none;
+          padding: 0;
+        }
+        .toc,
+        .back,
+        .skip,
+        .footer {
+          display: none;
+        }
+        .section {
+          border: 0;
+          box-shadow: none;
+          padding: 12px 0;
+          break-inside: auto;
+        }
+        .diagram,
+        .table-wrap,
+        .note,
+        h2,
+        h3 {
+          break-inside: avoid;
+        }
+        .chapter {
+          break-inside: auto;
+        }
+        a {
+          color: #222;
+        }
+        * {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">Theravāda Buddhism · Vi Diệu Pháp</div>
+        <h1>General Overview of Abhidhamma</h1>
+        <div class="subtitle">Tổng Quan Vi Diệu Pháp</div>
+        <p>
+          A study guide to the four ultimate realities, classifications of
+          consciousness and mental factors, and the nine chapters of the
+          <i>Abhidhammattha Saṅgaha</i>.
+        </p>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="toc">
+        <h2>Contents · Mục lục</h2>
+        <nav aria-label="Table of contents">
+          <a href="#intro">1. Introduction</a>
+          <a href="#tipitaka">2. The Tipiṭaka</a>
+          <a href="#realities">3. Four ultimate realities</a>
+          <a href="#citta">4. Tâm (Citta)</a>
+          <a href="#cetasika">5. Tâm sở (Cetasika)</a>
+          <a href="#rupa">6. Sắc pháp (Rūpa)</a>
+          <a href="#nibbana">7. Niết bàn (Nibbāna)</a>
+          <a href="#chapters">8. Nine chapters</a>
+          <a href="#study-order">9. Study order</a>
+          <a href="#summary">10. Summary</a>
+          <a href="#references">References</a>
+        </nav>
+      </aside>
+      <main id="content">
+        <section class="section" id="intro">
+          <h2>1. Introduction to Abhidhamma</h2>
+          <p>
+            <strong>Abhidhamma (Vi Diệu Pháp or Thắng Pháp)</strong> is the
+            systematic and analytical study of reality in Theravāda Buddhism.
+            Whereas the Sutta Piṭaka often explains teachings through
+            conversations, stories and practical instruction, Abhidhamma
+            analyzes experience through mental and material phenomena, their
+            characteristics, functions and conditional relations.
+          </p>
+          <h3>Meaning of Abhidhamma — Ý nghĩa</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Meaning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Abhi</td>
+                  <td>Vi diệu, Thắng</td>
+                  <td>Higher, distinguished, exceptional</td>
+                </tr>
+                <tr>
+                  <td>Dhamma</td>
+                  <td>Pháp</td>
+                  <td>Teaching, phenomenon or reality</td>
+                </tr>
+                <tr>
+                  <td>Abhidhamma</td>
+                  <td>Vi Diệu Pháp</td>
+                  <td>The higher or analytical teaching</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Purposes of studying Abhidhamma</h3>
+          <ul>
+            <li>Understand the nature and operation of consciousness.</li>
+            <li>Recognize wholesome and unwholesome mental states.</li>
+            <li>
+              Understand the relationship between mind and matter, karma and its
+              results.
+            </li>
+            <li>Examine death, rebirth and the cycle of existence.</li>
+            <li>
+              Develop insight into impermanence (<i>Anicca</i>), suffering
+              (<i>Dukkha</i>) and non-self (<i>Anattā</i>).
+            </li>
+            <li>
+              Establish a foundation for insight meditation and realization of
+              Nibbāna.
+            </li>
+          </ul>
+          <div class="note">
+            <strong>Key principle:</strong> The study of Abhidhamma is not
+            merely the memorization of lists. It is a framework for
+            understanding experience as conditioned phenomena rather than as a
+            permanent self.
+          </div>
+        </section>
+
+        <section class="section" id="tipitaka">
+          <h2>2. Abhidhamma within the Tipiṭaka</h2>
+          <div class="diagram">
+            <div class="node primary">
+              <b>Tipiṭaka — Tam Tạng</b
+              ><small>The Three Baskets of the Pāli Canon</small>
+            </div>
+            <div class="arrows" aria-hidden="true">↓</div>
+            <div class="grid three">
+              <div class="node">
+                <b>Vinaya Piṭaka</b
+                ><small>Tạng Luật<br />Monastic discipline</small>
+              </div>
+              <div class="node">
+                <b>Sutta Piṭaka</b><small>Tạng Kinh<br />Discourses</small>
+              </div>
+              <div class="node" style="background: #f1e0c2">
+                <b>Abhidhamma Piṭaka</b
+                ><small>Tạng Vi Diệu Pháp<br />Analysis of phenomena</small>
+              </div>
+            </div>
+          </div>
+          <h3>The Seven Books — Bảy Bộ Luận</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Main subject</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Dhammasaṅgaṇī</td>
+                  <td>Bộ Pháp Tụ</td>
+                  <td>Classification of phenomena</td>
+                </tr>
+                <tr>
+                  <td>Vibhaṅga</td>
+                  <td>Bộ Phân Tích</td>
+                  <td>Analysis of Buddhist teachings</td>
+                </tr>
+                <tr>
+                  <td>Dhātukathā</td>
+                  <td>Bộ Chất Ngữ</td>
+                  <td>Analysis of elements</td>
+                </tr>
+                <tr>
+                  <td>Puggalapaññatti</td>
+                  <td>Bộ Nhân Chế Định</td>
+                  <td>Classification of individuals</td>
+                </tr>
+                <tr>
+                  <td>Kathāvatthu</td>
+                  <td>Bộ Ngữ Tông</td>
+                  <td>Doctrinal discussions</td>
+                </tr>
+                <tr>
+                  <td>Yamaka</td>
+                  <td>Bộ Song Đối</td>
+                  <td>Analysis through paired questions</td>
+                </tr>
+                <tr>
+                  <td>Paṭṭhāna</td>
+                  <td>Bộ Vị Trí / Đại Duyên</td>
+                  <td>Conditional relationships</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="section" id="realities">
+          <h2>3. The Four Ultimate Realities — Bốn Pháp Chân Đế</h2>
+          <p>
+            Theravāda Abhidhamma classifies ultimate realities (<i
+              >Paramattha Dhamma</i
+            >) into four categories.
+          </p>
+          <div class="diagram">
+            <div class="node primary">
+              <b>Paramattha Dhamma — Pháp Chân Đế</b
+              ><small>Ultimate realities</small>
+            </div>
+            <div class="arrows" aria-hidden="true">↓</div>
+            <div class="grid four">
+              <div class="reality" style="--tone: var(--blue)">
+                <div class="name">Citta</div>
+                <div class="count">89 / 121</div>
+                <b>Tâm</b><small>Consciousness</small>
+              </div>
+              <div class="reality" style="--tone: var(--green)">
+                <div class="name">Cetasika</div>
+                <div class="count">52</div>
+                <b>Tâm sở</b><small>Mental factors</small>
+              </div>
+              <div class="reality" style="--tone: var(--gold)">
+                <div class="name">Rūpa</div>
+                <div class="count">28</div>
+                <b>Sắc pháp</b><small>Material phenomena</small>
+              </div>
+              <div class="reality" style="--tone: var(--purple)">
+                <div class="name">Nibbāna</div>
+                <div class="count">1</div>
+                <b>Niết bàn</b><small>Unconditioned reality</small>
+              </div>
+            </div>
+            <div class="grid two" style="margin-top: 12px">
+              <div class="node">
+                <b>Saṅkhata — Hữu vi</b
+                ><small
+                  >Citta, Cetasika and Rūpa<br />Conditioned phenomena</small
+                >
+              </div>
+              <div class="node" style="background: #f1eaf7">
+                <b>Asaṅkhata — Vô vi</b
+                ><small>Nibbāna<br />Unconditioned reality</small>
+              </div>
+            </div>
+          </div>
+          <h3>Conventional Reality vs. Ultimate Reality</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Aspect</th>
+                  <th>Conventional</th>
+                  <th>Ultimate</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Pāli</td>
+                  <td>Sammuti Sacca</td>
+                  <td>Paramattha Sacca</td>
+                </tr>
+                <tr>
+                  <td>Vietnamese</td>
+                  <td>Tục đế</td>
+                  <td>Chân đế</td>
+                </tr>
+                <tr>
+                  <td>Description</td>
+                  <td>Ordinary language and conventional designations</td>
+                  <td>Analysis in terms of fundamental phenomena</td>
+                </tr>
+                <tr>
+                  <td>Examples</td>
+                  <td>Person, house, tree, human body</td>
+                  <td>Consciousness, feeling, intention, material elements</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note">
+            <strong>Example:</strong> When we say “I am angry,” Abhidhamma
+            analyzes the experience as consciousness accompanied by mental
+            factors such as aversion rather than the activity of a permanent
+            self.
+          </div>
+        </section>
+
+        <section class="section" id="citta">
+          <h2>4. Citta — Tâm</h2>
+          <p>
+            <strong>Citta</strong> is consciousness whose essential
+            characteristic is knowing or experiencing an object (<i
+              >Ārammaṇa — Cảnh</i
+            >). Seeing, hearing, experiencing bodily sensations, remembering and
+            thinking all involve consciousness.
+          </p>
+          <h3>Classification of 89 / 121 Cittas</h3>
+          <div class="diagram" aria-label="Distribution of 89 cittas">
+            <div class="bar-row">
+              <div class="bar-label">
+                <span>Kāmāvacara — Dục giới</span><span>54</span>
+              </div>
+              <div class="track">
+                <div
+                  class="fill"
+                  style="--width: 60.674%; --tone: var(--blue)"
+                ></div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label">
+                <span>Rūpāvacara — Sắc giới</span><span>15</span>
+              </div>
+              <div class="track">
+                <div
+                  class="fill"
+                  style="--width: 16.854%; --tone: var(--green)"
+                ></div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label">
+                <span>Arūpāvacara — Vô sắc giới</span><span>12</span>
+              </div>
+              <div class="track">
+                <div
+                  class="fill"
+                  style="--width: 13.483%; --tone: var(--gold)"
+                ></div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label">
+                <span>Lokuttara — Siêu thế</span><span>8</span>
+              </div>
+              <div class="track">
+                <div
+                  class="fill"
+                  style="--width: 8.989%; --tone: var(--purple)"
+                ></div>
+              </div>
+            </div>
+            <small
+              >In the expanded classification, the eight supramundane cittas are
+              differentiated by five levels of jhāna, yielding 40 supramundane
+              cittas and 121 cittas in total.</small
+            >
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Number</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Akusala — Tâm bất thiện</td>
+                  <td>12</td>
+                  <td>Unwholesome consciousness</td>
+                </tr>
+                <tr>
+                  <td>Ahetuka — Tâm vô nhân</td>
+                  <td>18</td>
+                  <td>Consciousness without any of the six roots</td>
+                </tr>
+                <tr>
+                  <td>Kāma-sobhana — Dục giới tịnh hảo</td>
+                  <td>24</td>
+                  <td>Beautiful sense-sphere consciousness</td>
+                </tr>
+                <tr>
+                  <td>Rūpāvacara — Sắc giới</td>
+                  <td>15</td>
+                  <td>Fine-material-sphere consciousness</td>
+                </tr>
+                <tr>
+                  <td>Arūpāvacara — Vô sắc giới</td>
+                  <td>12</td>
+                  <td>Immaterial-sphere consciousness</td>
+                </tr>
+                <tr>
+                  <td>Lokuttara — Siêu thế</td>
+                  <td>8 or 40</td>
+                  <td>Path and fruition consciousness</td>
+                </tr>
+                <tr class="total">
+                  <td>Total</td>
+                  <td>89 or 121</td>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Four classifications according to nature — Jāti</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Meaning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Kusala</td>
+                  <td>Thiện</td>
+                  <td>Wholesome</td>
+                </tr>
+                <tr>
+                  <td>Akusala</td>
+                  <td>Bất thiện</td>
+                  <td>Unwholesome</td>
+                </tr>
+                <tr>
+                  <td>Vipāka</td>
+                  <td>Quả</td>
+                  <td>Resultant</td>
+                </tr>
+                <tr>
+                  <td>Kiriya</td>
+                  <td>Duy tác</td>
+                  <td>Functional</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Important principles</h3>
+          <ul>
+            <li>Each citta experiences an object.</li>
+            <li>Every citta arises together with associated mental factors.</li>
+            <li>Citta arises and ceases according to conditions.</li>
+            <li>It is not a permanent mind, soul or self.</li>
+          </ul>
+        </section>
+
+        <section class="section" id="cetasika">
+          <h2>5. Cetasika — Tâm Sở</h2>
+          <p>
+            Cetasikas are mental factors that arise in association with
+            consciousness and perform particular mental functions.
+          </p>
+          <div class="diagram">
+            <div class="grid two">
+              <div class="node">
+                <b>Citta — Tâm</b><small>Knows an object.</small>
+              </div>
+              <div class="node">
+                <b>Cetasika — Tâm sở</b
+                ><small
+                  >Performs functions such as feeling, perception and
+                  intention.</small
+                >
+              </div>
+            </div>
+          </div>
+          <h3>Four characteristics shared with Citta</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Explanation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ekuppāda</td>
+                  <td>Đồng sanh</td>
+                  <td>Arise together</td>
+                </tr>
+                <tr>
+                  <td>Ekanirodha</td>
+                  <td>Đồng diệt</td>
+                  <td>Cease together</td>
+                </tr>
+                <tr>
+                  <td>Ekālambana</td>
+                  <td>Đồng cảnh</td>
+                  <td>Experience the same object</td>
+                </tr>
+                <tr>
+                  <td>Ekavatthuka</td>
+                  <td>Đồng vật</td>
+                  <td>
+                    Share the same physical basis where a physical basis is
+                    present
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Classification of 52 Cetasikas</h3>
+          <div class="diagram">
+            <div
+              class="stacked"
+              aria-label="7 universal, 6 occasional, 14 unwholesome, 25 beautiful mental factors"
+            >
+              <div style="--n: 7; --tone: #537d96">7</div>
+              <div style="--n: 6; --tone: #8c743d">6</div>
+              <div style="--n: 14; --tone: #a76455">14</div>
+              <div style="--n: 25; --tone: #65856a">25</div>
+            </div>
+            <div class="legend">
+              <span
+                ><i class="dot" style="--tone: #537d96"></i>Universal — 7</span
+              ><span
+                ><i class="dot" style="--tone: #8c743d"></i>Occasional — 6</span
+              ><span
+                ><i class="dot" style="--tone: #a76455"></i>Unwholesome —
+                14</span
+              ><span
+                ><i class="dot" style="--tone: #65856a"></i>Beautiful — 25</span
+              >
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Group</th>
+                  <th>Vietnamese</th>
+                  <th>Number</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Sabbacittasādhāraṇa</td>
+                  <td>Biến hành</td>
+                  <td>7</td>
+                </tr>
+                <tr>
+                  <td>Pakiṇṇaka</td>
+                  <td>Biệt cảnh</td>
+                  <td>6</td>
+                </tr>
+                <tr>
+                  <td>Akusala</td>
+                  <td>Bất thiện</td>
+                  <td>14</td>
+                </tr>
+                <tr>
+                  <td>Sobhana</td>
+                  <td>Tịnh hảo</td>
+                  <td>25</td>
+                </tr>
+                <tr class="total">
+                  <td>Total</td>
+                  <td></td>
+                  <td>52</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Examples of important mental factors</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Function</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Phassa</td>
+                  <td>Xúc</td>
+                  <td>Contact with the object</td>
+                </tr>
+                <tr>
+                  <td>Vedanā</td>
+                  <td>Thọ</td>
+                  <td>Experiences feeling</td>
+                </tr>
+                <tr>
+                  <td>Saññā</td>
+                  <td>Tưởng</td>
+                  <td>Marks and recognizes the object</td>
+                </tr>
+                <tr>
+                  <td>Cetanā</td>
+                  <td>Tư</td>
+                  <td>Volition and coordination</td>
+                </tr>
+                <tr>
+                  <td>Manasikāra</td>
+                  <td>Tác ý</td>
+                  <td>Directs the mind toward the object</td>
+                </tr>
+                <tr>
+                  <td>Lobha</td>
+                  <td>Tham</td>
+                  <td>Attachment</td>
+                </tr>
+                <tr>
+                  <td>Dosa</td>
+                  <td>Sân</td>
+                  <td>Aversion</td>
+                </tr>
+                <tr>
+                  <td>Moha</td>
+                  <td>Si</td>
+                  <td>Delusion</td>
+                </tr>
+                <tr>
+                  <td>Sati</td>
+                  <td>Niệm</td>
+                  <td>Mindfulness</td>
+                </tr>
+                <tr>
+                  <td>Paññā</td>
+                  <td>Tuệ</td>
+                  <td>Understanding reality</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="section" id="rupa">
+          <h2>6. Rūpa — Sắc Pháp</h2>
+          <p>
+            Rūpa refers to material phenomena that do not possess the capacity
+            to know an object. Unlike citta and cetasika, rūpa is non-conscious.
+          </p>
+          <div class="diagram">
+            <div class="node primary">
+              <b>28 Material Phenomena — 28 Sắc pháp</b>
+            </div>
+            <div class="arrows" aria-hidden="true">↓</div>
+            <div class="grid two">
+              <div class="reality" style="--tone: var(--gold)">
+                <div class="count">4</div>
+                <b>Mahābhūta — Tứ đại</b><small>Primary elements</small>
+              </div>
+              <div class="reality" style="--tone: var(--gold)">
+                <div class="count">24</div>
+                <b>Upādāya Rūpa — Sắc y sinh</b
+                ><small>Derived material phenomena</small>
+              </div>
+            </div>
+          </div>
+          <h3>Four Great Elements — Tứ Đại</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Characteristic</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Paṭhavī</td>
+                  <td>Địa đại</td>
+                  <td>Hardness and softness</td>
+                </tr>
+                <tr>
+                  <td>Āpo</td>
+                  <td>Thủy đại</td>
+                  <td>Cohesion</td>
+                </tr>
+                <tr>
+                  <td>Tejo</td>
+                  <td>Hỏa đại</td>
+                  <td>Temperature</td>
+                </tr>
+                <tr>
+                  <td>Vāyo</td>
+                  <td>Phong đại</td>
+                  <td>Motion, support and pressure</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            These describe material characteristics rather than literal earth,
+            water, fire and air.
+          </p>
+          <h3>Four origins of Rūpa — Bốn nhân sinh sắc</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Origin</th>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Karma</td>
+                  <td>Kamma</td>
+                  <td>Nghiệp</td>
+                </tr>
+                <tr>
+                  <td>Consciousness</td>
+                  <td>Citta</td>
+                  <td>Tâm</td>
+                </tr>
+                <tr>
+                  <td>Temperature</td>
+                  <td>Utu</td>
+                  <td>Thời tiết / Nhiệt</td>
+                </tr>
+                <tr>
+                  <td>Nutriment</td>
+                  <td>Āhāra</td>
+                  <td>Vật thực</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Different types of rūpa arise from different origins, depending on
+            their particular nature.
+          </p>
+        </section>
+
+        <section class="section" id="nibbana">
+          <h2>7. Nibbāna — Niết Bàn</h2>
+          <p>
+            Nibbāna is the unconditioned ultimate reality and the final goal of
+            Buddhist practice.
+          </p>
+          <h3>Characteristics</h3>
+          <ul>
+            <li>Not produced by causes and conditions.</li>
+            <li>Does not arise and cease like conditioned phenomena.</li>
+            <li>
+              Directly realized by supramundane path and fruition consciousness.
+            </li>
+            <li>
+              Realization is associated with the eradication of defilements
+              according to the stages of awakening.
+            </li>
+          </ul>
+          <h3>Four stages of awakening</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Sotāpanna</td>
+                  <td>Tu-đà-hoàn — Nhập lưu</td>
+                </tr>
+                <tr>
+                  <td>Sakadāgāmi</td>
+                  <td>Tư-đà-hàm — Nhất lai</td>
+                </tr>
+                <tr>
+                  <td>Anāgāmi</td>
+                  <td>A-na-hàm — Bất lai</td>
+                </tr>
+                <tr>
+                  <td>Arahant</td>
+                  <td>A-la-hán</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note purple">
+            <strong>Important distinction:</strong> Nibbāna is not a physical
+            location, a heavenly realm or an eternal soul.
+          </div>
+        </section>
+
+        <section class="section" id="chapters">
+          <h2>8. Nine Chapters of Abhidhamma — Chín Chương Vi Diệu Pháp</h2>
+          <p>
+            The <i>Abhidhammattha Saṅgaha</i> is a traditional study manual
+            organized into nine chapters. It is distinct from the seven
+            canonical books of the Abhidhamma Piṭaka.
+          </p>
+          <div class="diagram chapter-map">
+            <div class="group" style="--tone: var(--blue)">
+              <b>Foundation — Nền tảng</b>
+              <ul>
+                <li><a href="#ch1">1. Consciousness — Tâm</a></li>
+                <li><a href="#ch2">2. Mental Factors — Tâm sở</a></li>
+                <li><a href="#ch3">3. Miscellaneous — Tạp yếu</a></li>
+              </ul>
+            </div>
+            <div class="group" style="--tone: var(--green)">
+              <b>Operation of consciousness — Sự vận hành của tâm</b>
+              <ul>
+                <li><a href="#ch4">4. Cognitive Process — Lộ tâm</a></li>
+                <li>
+                  <a href="#ch5">5. Process-Free Consciousness — Ly lộ tâm</a>
+                </li>
+              </ul>
+            </div>
+            <div class="group" style="--tone: var(--gold)">
+              <b>Material and unconditioned reality — Sắc pháp và pháp vô vi</b>
+              <ul>
+                <li>
+                  <a href="#ch6"
+                    >6. Matter and Nibbāna — Sắc pháp và Niết bàn</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="group" style="--tone: var(--purple)">
+              <b>Integration and practice — Tổng hợp và thực hành</b>
+              <ul>
+                <li><a href="#ch7">7. Categories — Tổng hợp các pháp</a></li>
+                <li><a href="#ch8">8. Conditionality — Duyên hệ</a></li>
+                <li><a href="#ch9">9. Meditation — Nghiệp xứ</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <article class="chapter" id="ch1">
+            <h3>Chapter I — Consciousness (Cittasaṅgaha)</h3>
+            <p class="term">Tâm</p>
+            <p>
+              Studies the classification and characteristics of consciousness.
+            </p>
+            <ul>
+              <li>89 or 121 cittas.</li>
+              <li>
+                12 unwholesome cittas, 18 rootless cittas, and 24 beautiful
+                sense-sphere cittas.
+              </li>
+              <li>Fine-material, immaterial and supramundane consciousness.</li>
+            </ul>
+            <p class="question">
+              Central question: What kinds of consciousness can arise?
+            </p>
+          </article>
+          <article class="chapter" id="ch2">
+            <h3>Chapter II — Mental Factors (Cetasikasaṅgaha)</h3>
+            <p class="term">Tâm sở</p>
+            <p>
+              Studies the mental factors that arise together with consciousness.
+            </p>
+            <ul>
+              <li>52 mental factors and their classifications.</li>
+              <li>Association and combination of citta and cetasika.</li>
+              <li>Wholesome and unwholesome mental qualities.</li>
+            </ul>
+            <p class="question">
+              Central question: What mental factors accompany each type of
+              consciousness?
+            </p>
+          </article>
+          <article class="chapter" id="ch3">
+            <h3>Chapter III — Miscellaneous (Pakiṇṇakasaṅgaha)</h3>
+            <p class="term">Tạp yếu</p>
+            <p>Studies consciousness according to six classifications.</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Classification</th>
+                    <th>Pāli</th>
+                    <th>Vietnamese</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Feeling</td>
+                    <td>Vedanā</td>
+                    <td>Thọ</td>
+                  </tr>
+                  <tr>
+                    <td>Root</td>
+                    <td>Hetu</td>
+                    <td>Nhân</td>
+                  </tr>
+                  <tr>
+                    <td>Function</td>
+                    <td>Kicca</td>
+                    <td>Phận sự</td>
+                  </tr>
+                  <tr>
+                    <td>Door</td>
+                    <td>Dvāra</td>
+                    <td>Môn</td>
+                  </tr>
+                  <tr>
+                    <td>Object</td>
+                    <td>Ārammaṇa</td>
+                    <td>Cảnh</td>
+                  </tr>
+                  <tr>
+                    <td>Physical base</td>
+                    <td>Vatthu</td>
+                    <td>Vật</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h4>Six roots of consciousness</h4>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Unwholesome roots</th>
+                    <th>Beautiful roots</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Lobha — Tham</td>
+                    <td>Alobha — Vô tham</td>
+                  </tr>
+                  <tr>
+                    <td>Dosa — Sân</td>
+                    <td>Adosa — Vô sân</td>
+                  </tr>
+                  <tr>
+                    <td>Moha — Si</td>
+                    <td>Amoha — Vô si</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="question">
+              Central question: What are the characteristics and functions of
+              each citta?
+            </p>
+          </article>
+          <article class="chapter" id="ch4">
+            <h3>Chapter IV — Cognitive Process (Vīthisaṅgaha)</h3>
+            <p class="term">Lộ tâm</p>
+            <p>
+              Studies how consciousness occurs in cognitive sequences when
+              experiencing an object through one of the six doors.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Six Doors (Lục môn)</th>
+                    <th>Vietnamese</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Eye door</td>
+                    <td>Nhãn môn</td>
+                  </tr>
+                  <tr>
+                    <td>Ear door</td>
+                    <td>Nhĩ môn</td>
+                  </tr>
+                  <tr>
+                    <td>Nose door</td>
+                    <td>Tỷ môn</td>
+                  </tr>
+                  <tr>
+                    <td>Tongue door</td>
+                    <td>Thiệt môn</td>
+                  </tr>
+                  <tr>
+                    <td>Body door</td>
+                    <td>Thân môn</td>
+                  </tr>
+                  <tr>
+                    <td>Mind door</td>
+                    <td>Ý môn</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h4>Example: A five-door cognitive process</h4>
+            <div class="diagram">
+              <div class="flow">
+                <div class="node">
+                  <b>Bhavaṅga — Hữu phần</b><small>Life-continuum</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node">
+                  <b>Pañcadvārāvajjana — Khai ngũ môn</b
+                  ><small>Adverting to the sense object</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node">
+                  <b>Pañcaviññāṇa — Ngũ thức</b
+                  ><small>Sense consciousness</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node">
+                  <b>Sampaṭicchana — Tiếp thâu</b
+                  ><small>Receiving the object</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node">
+                  <b>Santīraṇa — Quan sát</b><small>Investigating</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node">
+                  <b>Voṭṭhabbana — Xác định</b><small>Determining</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node highlight">
+                  <b>Javana — Đổng lực</b
+                  ><small>Active response to the object</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node">
+                  <b>Tadārammaṇa — Na cảnh</b><small>Registration</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node">
+                  <b>Bhavaṅga — Hữu phần</b
+                  ><small>Return to life-continuum</small>
+                </div>
+              </div>
+              <small
+                >Simplified process for a sufficiently strong sense object.
+                Individual thought-moments and variations are not shown.</small
+              >
+            </div>
+            <p class="question">
+              Central question: How does consciousness experience and respond to
+              an object?
+            </p>
+          </article>
+          <article class="chapter" id="ch5">
+            <h3>Chapter V — Process-Free Consciousness (Vīthimuttasaṅgaha)</h3>
+            <p class="term">Ly lộ tâm</p>
+            <p>
+              Studies consciousness occurring outside active cognitive
+              processes, as well as karma, rebirth and the planes of existence.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Pāli</th>
+                    <th>Vietnamese</th>
+                    <th>Function</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Paṭisandhi</td>
+                    <td>Tâm tục sinh</td>
+                    <td>Rebirth-linking</td>
+                  </tr>
+                  <tr>
+                    <td>Bhavaṅga</td>
+                    <td>Tâm hữu phần</td>
+                    <td>Life-continuum</td>
+                  </tr>
+                  <tr>
+                    <td>Cuti</td>
+                    <td>Tâm tử</td>
+                    <td>Death consciousness</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="diagram">
+              <div class="flow">
+                <div class="node">
+                  <b>Paṭisandhi — Tục sinh</b
+                  ><small>Beginning of an existence</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node highlight">
+                  <b>Bhavaṅga + cognitive processes</b
+                  ><small>Continuity and experiences throughout life</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node">
+                  <b>Cuti — Tử tâm</b
+                  ><small>Final consciousness of an existence</small>
+                </div>
+                <div class="arrows">↓</div>
+                <div class="node">
+                  <b>New Paṭisandhi</b
+                  ><small
+                    >Rebirth where conditions for continued existence
+                    remain</small
+                  >
+                </div>
+              </div>
+            </div>
+            <ul>
+              <li>31 planes of existence.</li>
+              <li>Classification of karma and causes of rebirth.</li>
+              <li>
+                Death and rebirth, including objects of consciousness near
+                death.
+              </li>
+            </ul>
+            <p class="question">
+              Central question: How does existence continue without a permanent
+              self?
+            </p>
+          </article>
+          <article class="chapter" id="ch6">
+            <h3>Chapter VI — Matter (Rūpasaṅgaha)</h3>
+            <p class="term">Sắc pháp và Niết bàn</p>
+            <p>
+              Studies the classification and origin of matter and concludes with
+              an explanation of Nibbāna.
+            </p>
+            <ul>
+              <li>28 material phenomena and the four great elements.</li>
+              <li>Four causes of material phenomena.</li>
+              <li>Material groups (<i>Rūpa-kalāpa</i>).</li>
+              <li>Arising and cessation of material phenomena.</li>
+              <li>Nibbāna as unconditioned reality.</li>
+            </ul>
+            <p class="question">
+              Central question: What constitutes material existence, and how
+              does it differ from Nibbāna?
+            </p>
+          </article>
+          <article class="chapter" id="ch7">
+            <h3>Chapter VII — Categories (Samuccayasaṅgaha)</h3>
+            <p class="term">Tổng hợp các pháp</p>
+            <p>
+              Organizes previously studied phenomena into broader doctrinal
+              classifications.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Topic</th>
+                    <th>Pāli</th>
+                    <th>Vietnamese</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Defilements</td>
+                    <td>Kilesa</td>
+                    <td>Phiền não</td>
+                  </tr>
+                  <tr>
+                    <td>Five hindrances</td>
+                    <td>Nīvaraṇa</td>
+                    <td>Triền cái</td>
+                  </tr>
+                  <tr>
+                    <td>Ten fetters</td>
+                    <td>Saṃyojana</td>
+                    <td>Kiết sử</td>
+                  </tr>
+                  <tr>
+                    <td>Five aggregates</td>
+                    <td>Khandha</td>
+                    <td>Ngũ uẩn</td>
+                  </tr>
+                  <tr>
+                    <td>Twelve sense bases</td>
+                    <td>Āyatana</td>
+                    <td>Thập nhị xứ</td>
+                  </tr>
+                  <tr>
+                    <td>Eighteen elements</td>
+                    <td>Dhātu</td>
+                    <td>Thập bát giới</td>
+                  </tr>
+                  <tr>
+                    <td>Four Noble Truths</td>
+                    <td>Ariyasacca</td>
+                    <td>Tứ thánh đế</td>
+                  </tr>
+                  <tr>
+                    <td>Thirty-seven requisites of enlightenment</td>
+                    <td>Bodhipakkhiya Dhamma</td>
+                    <td>37 pháp trợ giác ngộ</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="question">
+              Central question: How do ultimate realities fit into the broader
+              teachings of Buddhism?
+            </p>
+          </article>
+          <article class="chapter" id="ch8">
+            <h3>Chapter VIII — Conditionality (Paccayasaṅgaha)</h3>
+            <p class="term">Duyên hệ</p>
+            <p>
+              Examines how phenomena arise and influence one another through
+              conditions. It presents dependent origination, conditional
+              relations, and conceptual designations (<i>Paññatti — Chế định</i
+              >).
+            </p>
+            <h4>Dependent Origination — Paṭiccasamuppāda (Duyên khởi)</h4>
+            <div class="diagram">
+              <div class="chain">
+                <div class="node">
+                  <b>Avijjā — Vô minh</b><small>Ignorance</small>
+                </div>
+                <div class="node">
+                  <b>Saṅkhāra — Hành</b><small>Volitional formations</small>
+                </div>
+                <div class="node">
+                  <b>Viññāṇa — Thức</b><small>Consciousness</small>
+                </div>
+                <div class="node">
+                  <b>Nāmarūpa — Danh sắc</b
+                  ><small>Mentality and materiality</small>
+                </div>
+                <div class="node">
+                  <b>Saḷāyatana — Lục nhập</b><small>Six sense bases</small>
+                </div>
+                <div class="node">
+                  <b>Phassa — Xúc</b><small>Contact</small>
+                </div>
+                <div class="node">
+                  <b>Vedanā — Thọ</b><small>Feeling</small>
+                </div>
+                <div class="node"><b>Taṇhā — Ái</b><small>Craving</small></div>
+                <div class="node">
+                  <b>Upādāna — Thủ</b><small>Clinging</small>
+                </div>
+                <div class="node">
+                  <b>Bhava — Hữu</b><small>Becoming</small>
+                </div>
+                <div class="node"><b>Jāti — Sinh</b><small>Birth</small></div>
+                <div class="node">
+                  <b>Jarāmaraṇa — Lão tử</b><small>Aging and death</small>
+                </div>
+              </div>
+              <small
+                >Read from 1 to 12, in order. The links express conditional
+                relations, not necessarily a single linear timeline.</small
+              >
+            </div>
+            <h4>Twenty-Four Conditional Relations — Paṭṭhāna (24 Duyên)</h4>
+            <p>Selected examples:</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Pāli</th>
+                    <th>Vietnamese</th>
+                    <th>Meaning</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Hetu Paccaya</td>
+                    <td>Nhân duyên</td>
+                    <td>Root condition</td>
+                  </tr>
+                  <tr>
+                    <td>Ārammaṇa Paccaya</td>
+                    <td>Cảnh duyên</td>
+                    <td>Object condition</td>
+                  </tr>
+                  <tr>
+                    <td>Sahajāta Paccaya</td>
+                    <td>Đồng sanh duyên</td>
+                    <td>Co-nascence condition</td>
+                  </tr>
+                  <tr>
+                    <td>Anantara Paccaya</td>
+                    <td>Vô gián duyên</td>
+                    <td>Proximity condition</td>
+                  </tr>
+                  <tr>
+                    <td>Kamma Paccaya</td>
+                    <td>Nghiệp duyên</td>
+                    <td>Karma condition</td>
+                  </tr>
+                  <tr>
+                    <td>Vipāka Paccaya</td>
+                    <td>Quả duyên</td>
+                    <td>Result condition</td>
+                  </tr>
+                  <tr>
+                    <td>Āhāra Paccaya</td>
+                    <td>Vật thực duyên</td>
+                    <td>Nutriment condition</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="question">
+              Central question: Why do phenomena arise, and how do they
+              condition one another?
+            </p>
+          </article>
+          <article class="chapter" id="ch9">
+            <h3>Chapter IX — Meditation (Kammaṭṭhānasaṅgaha)</h3>
+            <p class="term">Nghiệp xứ</p>
+            <p>
+              Applies the understanding of mental and material phenomena to
+              meditation and liberation.
+            </p>
+            <div class="diagram">
+              <div class="grid two">
+                <div class="node">
+                  <b>Samatha — Thiền chỉ</b
+                  ><small
+                    >Development of tranquility and concentration; includes the
+                    40 traditional meditation subjects and cultivation of
+                    jhāna.</small
+                  >
+                </div>
+                <div class="node">
+                  <b>Vipassanā — Thiền quán</b
+                  ><small
+                    >Development of insight into phenomena as impermanent,
+                    unsatisfactory and non-self.</small
+                  >
+                </div>
+              </div>
+            </div>
+            <ul>
+              <li>Seven stages of purification (<i>Visuddhi</i>).</li>
+              <li>Development of insight knowledge (<i>Vipassanā Ñāṇa</i>).</li>
+              <li>Path and fruition (<i>Magga</i> and <i>Phala</i>).</li>
+              <li>Realization of Nibbāna.</li>
+            </ul>
+            <p class="question">
+              Central question: How can understanding reality contribute to
+              liberation?
+            </p>
+          </article>
+        </section>
+
+        <section class="section" id="study-order">
+          <h2>9. Recommended Study Order</h2>
+          <p>
+            Suggested sequence for organizing a personal Abhidhamma study
+            collection, starting with foundations and progressing to
+            conditionality and practice.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order</th>
+                  <th>Topic</th>
+                  <th>Vietnamese</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Introduction to Abhidhamma</td>
+                  <td>Tổng quan Vi Diệu Pháp</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Four Ultimate Realities</td>
+                  <td>Bốn Pháp Chân Đế</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Understanding Consciousness</td>
+                  <td>Khái niệm về Tâm</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Classification of 89 / 121 Cittas</td>
+                  <td>Phân loại Tâm</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>Mental Factors</td>
+                  <td>Tâm sở</td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td>Association of Citta and Cetasika</td>
+                  <td>Tương ưng Tâm và Tâm sở</td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td>Miscellaneous Classifications</td>
+                  <td>Tạp yếu</td>
+                </tr>
+                <tr>
+                  <td>8</td>
+                  <td>Cognitive Processes</td>
+                  <td>Lộ tâm</td>
+                </tr>
+                <tr>
+                  <td>9</td>
+                  <td>Karma, Death and Rebirth</td>
+                  <td>Nghiệp, Tử và Tục sinh</td>
+                </tr>
+                <tr>
+                  <td>10</td>
+                  <td>Material Phenomena</td>
+                  <td>Sắc pháp</td>
+                </tr>
+                <tr>
+                  <td>11</td>
+                  <td>Nibbāna</td>
+                  <td>Niết bàn</td>
+                </tr>
+                <tr>
+                  <td>12</td>
+                  <td>Categories of Dhammas</td>
+                  <td>Tổng hợp các pháp</td>
+                </tr>
+                <tr>
+                  <td>13</td>
+                  <td>Dependent Origination</td>
+                  <td>Duyên khởi</td>
+                </tr>
+                <tr>
+                  <td>14</td>
+                  <td>Twenty-Four Conditional Relations</td>
+                  <td>24 Duyên</td>
+                </tr>
+                <tr>
+                  <td>15</td>
+                  <td>Meditation and Liberation</td>
+                  <td>Thiền tập và Giải thoát</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="section" id="summary">
+          <h2>10. Summary — Tổng kết</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Section</th>
+                  <th>Fundamental question</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Citta</td>
+                  <td>What knows the object?</td>
+                </tr>
+                <tr>
+                  <td>Cetasika</td>
+                  <td>What mental factors accompany consciousness?</td>
+                </tr>
+                <tr>
+                  <td>Miscellaneous</td>
+                  <td>How is consciousness further classified?</td>
+                </tr>
+                <tr>
+                  <td>Vīthi</td>
+                  <td>How does the cognitive process operate?</td>
+                </tr>
+                <tr>
+                  <td>Vīthimutta</td>
+                  <td>How do life-continuity, death and rebirth occur?</td>
+                </tr>
+                <tr>
+                  <td>Rūpa</td>
+                  <td>What constitutes material reality?</td>
+                </tr>
+                <tr>
+                  <td>Nibbāna</td>
+                  <td>What is unconditioned reality?</td>
+                </tr>
+                <tr>
+                  <td>Samuccaya</td>
+                  <td>How are phenomena grouped?</td>
+                </tr>
+                <tr>
+                  <td>Paccaya</td>
+                  <td>How do phenomena condition one another?</td>
+                </tr>
+                <tr>
+                  <td>Bhāvanā</td>
+                  <td>
+                    How is understanding developed into liberating wisdom?
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note green">
+            <strong>Essential purpose:</strong> To understand the true nature of
+            experience and develop wisdom that weakens and ultimately eradicates
+            greed, hatred and delusion.
+          </div>
+        </section>
+
+        <section class="section ref" id="references">
+          <h2>References</h2>
+          <ul>
+            <li>
+              Bhikkhu Bodhi (ed.),
+              <a
+                href="https://www.bps.lk/olib/bp/bp304s_Bfodhi_Comprehensive_Manual_of_Abhidhamma.pdf"
+                target="_blank"
+                rel="noopener"
+                >A Comprehensive Manual of Abhidhamma</a
+              >, Buddhist Publication Society.
+            </li>
+            <li>
+              Nārada Mahāthera,
+              <a
+                href="https://www.abhidhamma.org/wp-content/uploads/2022/05/abhidhamma.pdf"
+                target="_blank"
+                rel="noopener"
+                >A Manual of Abhidhamma</a
+              >.
+            </li>
+          </ul>
+          <p>
+            <strong>Scope:</strong> These notes use the traditional nine-chapter
+            outline of the <i>Abhidhammattha Saṅgaha</i>. The four ultimate
+            realities and seven canonical books are included as related
+            frameworks. Vietnamese renderings of technical terms may vary by
+            teacher and text.
+          </p>
+        </section>
+      </main>
+    </div>
+    <footer class="footer">Theravāda Buddhism · Abhidhamma Study Notes</footer>
+    <a class="back" href="#top" aria-label="Back to top" title="Back to top"
+      >↑</a
+    >
+    <script>
+      (function () {
+        const links = [...document.querySelectorAll(".toc a")];
+        const sections = links.map((a) =>
+          document.getElementById(a.getAttribute("href").slice(1)),
+        );
+        function highlight() {
+          let index = 0;
+          for (let i = 0; i < sections.length; i++) {
+            if (sections[i].getBoundingClientRect().top <= 140) index = i;
+          }
+          links.forEach((a, i) => {
+            a.classList.toggle("active", i === index);
+            if (i === index) a.setAttribute("aria-current", "location");
+            else a.removeAttribute("aria-current");
+          });
+        }
+        window.addEventListener("scroll", highlight, { passive: true });
+        window.addEventListener("resize", highlight);
+        highlight();
+      })();
+    </script>
+  </body>
+</html>

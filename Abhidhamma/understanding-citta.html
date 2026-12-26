@@ -1,0 +1,1398 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bilingual Theravāda Abhidhamma study notes on Tâm (Citta), its characteristics, types, and four conditions for arising."
+    />
+    <title>Understanding Tâm (Citta) | Abhidhamma Notes</title>
+    <style>
+      :root {
+        --paper: #fcfaf5;
+        --surface: #fffefa;
+        --ink: #282e29;
+        --muted: #57645c;
+        --green: #315c47;
+        --deep: #233f34;
+        --line: #dce2d7;
+        --gold: #ac813d;
+        --red: #a54c43;
+        --shadow: 0 5px 24px #233f340a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 24px;
+      }
+      body {
+        margin: 0;
+        font:
+          16px/1.7 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+      }
+      a {
+        color: var(--green);
+        text-underline-offset: 3px;
+      }
+      a:hover {
+        color: #896124;
+      }
+      header {
+        background: var(--deep);
+        color: #f9f5e8;
+        padding: 55px 24px 45px;
+        border-bottom: 5px solid #c8a569;
+      }
+      header .inner {
+        max-width: 1120px;
+        margin: auto;
+      }
+      header .eyebrow {
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.19em;
+        color: #dfc995;
+        font-weight: 700;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.25;
+      }
+      h1 {
+        font-family: Georgia, serif;
+        font-size: clamp(2.5rem, 6vw, 4.1rem);
+        font-weight: normal;
+        margin: 12px 0 9px;
+      }
+      header p {
+        margin: 0;
+        max-width: 780px;
+        color: #dfebdf;
+        font-size: 1.04rem;
+      }
+      .layout {
+        max-width: 1120px;
+        margin: 32px auto 70px;
+        display: grid;
+        grid-template-columns: 238px minmax(0, 1fr);
+        align-items: start;
+        gap: 28px;
+        padding: 0 22px;
+      }
+      nav {
+        position: sticky;
+        top: 22px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 18px;
+        box-shadow: var(--shadow);
+      }
+      nav h2 {
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        margin: 0 0 12px;
+        color: var(--muted);
+      }
+      nav a {
+        display: block;
+        font-size: 0.86rem;
+        line-height: 1.4;
+        text-decoration: none;
+        padding: 8px 9px;
+        border-radius: 6px;
+      }
+      nav a:hover {
+        background: #e8eee5;
+      }
+      main {
+        min-width: 0;
+      }
+      section {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 26px 30px;
+        margin-bottom: 20px;
+        box-shadow: var(--shadow);
+      }
+      section h2 {
+        color: var(--deep);
+        font-family: Georgia, serif;
+        font-size: 1.65rem;
+        margin: 0 0 15px;
+      }
+      h3 {
+        color: var(--green);
+        font-size: 1.12rem;
+        margin-top: 26px;
+      }
+      p {
+        margin: 12px 0;
+      }
+      ul,
+      ol {
+        padding-left: 25px;
+      }
+      li {
+        margin: 5px 0;
+      }
+      .definition {
+        font-size: 1.14rem;
+        border-left: 4px solid var(--gold);
+        background: #f5eddc;
+        padding: 17px 20px;
+        border-radius: 0 9px 9px 0;
+        margin: 18px 0;
+      }
+      .definition strong {
+        display: block;
+        color: var(--deep);
+      }
+      .note {
+        background: #edf3ed;
+        border: 1px solid #d7e4d7;
+        border-radius: 9px;
+        padding: 13px 16px;
+        margin: 16px 0;
+      }
+      .note strong {
+        color: var(--green);
+      }
+      .table-wrap {
+        overflow-x: auto;
+        margin: 16px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.93rem;
+        min-width: 420px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 11px 12px;
+        vertical-align: top;
+        border-bottom: 1px solid var(--line);
+      }
+      th {
+        color: white;
+        background: var(--green);
+        font-weight: 600;
+      }
+      tr:nth-child(even) td {
+        background: #f6f8f3;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      .num {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin: 17px 0;
+      }
+      .tile {
+        padding: 16px;
+        border-radius: 11px;
+        background: #eff3ec;
+        border: 1px solid #dce6da;
+      }
+      .tile h3 {
+        margin: 0 0 2px;
+        color: var(--deep);
+      }
+      .tile p {
+        font-size: 0.92rem;
+        margin: 7px 0 0;
+      }
+      .tile small {
+        display: block;
+        color: var(--muted);
+        font-size: 0.83rem;
+      }
+      .tile.gold {
+        background: #f7edda;
+        border-color: #eadcc0;
+      }
+      .tile.purple {
+        background: #f1e9f5;
+        border-color: #e3d8e9;
+      }
+      .tile.blue {
+        background: #e8eff7;
+        border-color: #d6e2eb;
+      }
+      .tile.red {
+        background: #f7e8e3;
+        border-color: #eed9d1;
+      }
+      .diagram {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin: 22px 0;
+      }
+      .diagram .tile {
+        text-align: center;
+        flex: 1;
+      }
+      .arrow {
+        color: var(--gold);
+        font-weight: bold;
+        font-size: 1.7rem;
+        text-align: center;
+      }
+      .arrow small {
+        display: block;
+        font-size: 0.74rem;
+        color: var(--muted);
+        font-weight: 500;
+      }
+      .center {
+        text-align: center;
+      }
+      .result {
+        border: 2px solid #88a38d;
+        border-radius: 10px;
+        text-align: center;
+        font-weight: 700;
+        padding: 16px;
+        background: #f3f7ee;
+        color: var(--deep);
+      }
+      .timeline {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin: 18px 0;
+      }
+      .moment {
+        border: 1px solid var(--line);
+        padding: 10px 7px;
+        border-radius: 8px;
+        text-align: center;
+        background: #f7f9f4;
+        font-size: 0.78rem;
+      }
+      .moment strong {
+        display: block;
+        color: var(--green);
+        font-size: 0.91rem;
+      }
+      .stages {
+        display: flex;
+        gap: 3px;
+        justify-content: center;
+        margin-top: 8px;
+      }
+      .stages span {
+        background: #ddebdc;
+        border-radius: 4px;
+        padding: 4px 6px;
+      }
+      .stages span:nth-child(2) {
+        background: #f1e7c9;
+      }
+      .stages span:nth-child(3) {
+        background: #eed9d2;
+      }
+      .bar {
+        display: flex;
+        border-radius: 8px;
+        overflow: hidden;
+        height: 36px;
+        margin-top: 18px;
+        color: white;
+        font-size: 0.86rem;
+        font-weight: 700;
+      }
+      .bar span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        font-size: 0.82rem;
+        margin: 10px 0 18px;
+      }
+      .legend span::before {
+        content: "";
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        background: var(--swatch);
+        border-radius: 2px;
+        margin-right: 6px;
+      }
+      .steps {
+        list-style: none;
+        padding: 0;
+        counter-reset: step;
+      }
+      .steps li {
+        counter-increment: step;
+        position: relative;
+        padding: 0 0 20px 42px;
+        margin: 0;
+        border-left: 2px solid #dbe6d8;
+        margin-left: 16px;
+      }
+      .steps li:last-child {
+        border-left-color: transparent;
+        padding-bottom: 0;
+      }
+      .steps li::before {
+        content: counter(step);
+        position: absolute;
+        left: -15px;
+        top: 0;
+        width: 28px;
+        height: 28px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        color: white;
+        background: var(--green);
+        font-size: 0.82rem;
+        font-weight: 700;
+      }
+      .steps strong {
+        display: block;
+      }
+      .subtle {
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      .formula {
+        text-align: center;
+        font-size: 1.6rem;
+        color: var(--green);
+        font-weight: 700;
+        background: #eff3ec;
+        padding: 12px;
+        border-radius: 8px;
+      }
+      .backtop {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        border-radius: 50%;
+        width: 44px;
+        height: 44px;
+        display: grid;
+        place-items: center;
+        text-decoration: none;
+        color: white;
+        background: var(--green);
+        font-size: 24px;
+        box-shadow: 0 3px 12px #233f3430;
+      }
+      .backtop:hover {
+        color: white;
+        background: var(--deep);
+      }
+      footer {
+        font-size: 0.86rem;
+        color: var(--muted);
+        padding: 0 6px;
+      }
+      .sources li {
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 760px) {
+        header {
+          padding: 35px 20px;
+        }
+        .layout {
+          display: block;
+          padding: 0 14px;
+          margin-top: 17px;
+        }
+        nav {
+          position: static;
+          margin-bottom: 16px;
+        }
+        nav a {
+          display: inline-block;
+          padding: 7px 9px;
+        }
+        section {
+          padding: 20px 17px;
+        }
+        section h2 {
+          font-size: 1.45rem;
+        }
+        .grid {
+          gap: 8px;
+        }
+        .tile {
+          padding: 12px;
+        }
+        .timeline {
+          gap: 4px;
+        }
+        .stages span {
+          padding: 3px;
+        }
+        .backtop {
+          right: 12px;
+          bottom: 12px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+          color: black;
+          font-size: 11pt;
+        }
+        header {
+          background: white;
+          color: black;
+          border-bottom: 2px solid #aaa;
+          padding: 10px 0;
+        }
+        header p,
+        header .eyebrow {
+          color: black;
+        }
+        nav,
+        .backtop {
+          display: none;
+        }
+        .layout {
+          display: block;
+          margin: 10px 0;
+          padding: 0;
+          max-width: none;
+        }
+        section {
+          box-shadow: none;
+          border: 0;
+          border-radius: 0;
+          padding: 10px 0;
+          break-inside: auto;
+        }
+        .tile,
+        table,
+        .diagram,
+        .timeline {
+          break-inside: avoid;
+        }
+        h2,
+        h3 {
+          break-after: avoid;
+        }
+        th {
+          background: #eee;
+          color: black;
+        }
+        .bar {
+          color: black;
+        }
+        a {
+          color: black;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <header>
+      <div class="inner">
+        <div class="eyebrow">Theravāda Buddhism · Vi Diệu Pháp</div>
+        <h1>Understanding Tâm <em>(Citta)</em></h1>
+        <p>
+          Consciousness, its characteristics, associated mental factors,
+          classifications, and the four principal conditions for its arising.
+        </p>
+      </div>
+    </header>
+    <div class="layout">
+      <nav aria-label="Table of contents">
+        <h2>Contents</h2>
+        <a href="#definition">1. What is Tâm?</a
+        ><a href="#object">2. Tâm &amp; Cảnh</a
+        ><a href="#cetasika">3. Tâm &amp; Tâm sở</a
+        ><a href="#momentary">4. Sát-na tâm</a
+        ><a href="#conditions">5. Four conditions for arising</a
+        ><a href="#bell">6. Example: Hearing a bell</a
+        ><a href="#types">7. Classification of Tâm</a
+        ><a href="#greed">8. Eight greed-rooted cittas</a
+        ><a href="#insult">9. Example: Hearing an insult</a
+        ><a href="#realities">10. Four ultimate realities</a
+        ><a href="#summary">11. Key principles</a
+        ><a href="#references">References</a>
+      </nav>
+      <main>
+        <section id="definition">
+          <h2>1. What is Tâm (Citta)?</h2>
+          <div class="definition">
+            <strong lang="vi">Tâm là pháp có đặc tính nhận biết cảnh.</strong
+            >Consciousness is the mental phenomenon whose essential
+            characteristic is knowing an object.
+          </div>
+          <p>
+            In ordinary Vietnamese, <em>tâm</em> can refer to one's thoughts,
+            heart, feelings, intentions, or personality. In Abhidhamma,
+            <em>citta</em> is used more specifically for an occurrence of
+            consciousness that experiences an object, rather than a permanent
+            mind or self.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Terminology</th>
+                  <th>Meaning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Tâm</td>
+                  <td>Citta — consciousness</td>
+                </tr>
+                <tr>
+                  <td>Đặc tính (Lakkhaṇa)</td>
+                  <td>Knowing an object</td>
+                </tr>
+                <tr>
+                  <td>Cảnh (Ārammaṇa)</td>
+                  <td>The object experienced by consciousness</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Seeing a color, hearing a sound, smelling a fragrance, and
+            remembering something all involve consciousness. Knowing an object
+            does not necessarily imply recognizing its identity, understanding
+            it, or possessing wisdom about it.
+          </p>
+          <div class="note">
+            <strong>Key distinction:</strong> Citta is the occurrence of
+            knowing, not a permanent entity that performs the knowing.
+          </div>
+          <h3>Four defining aspects of Citta (Bốn đặc tướng phân tích)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Aspect</th>
+                  <th>Explanation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Đặc tính (Lakkhaṇa)</td>
+                  <td>Cognizes an object.</td>
+                </tr>
+                <tr>
+                  <td>Phận sự (Rasa)</td>
+                  <td>
+                    Functions as the leader of the accompanying mental factors.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Biểu hiện (Paccupaṭṭhāna)</td>
+                  <td>Appears as a continuity of mental processes.</td>
+                </tr>
+                <tr>
+                  <td>Nhân cận (Padaṭṭhāna)</td>
+                  <td>
+                    Mind-and-matter (Nāmarūpa); the associated mental phenomena
+                    and material basis where applicable.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="subtle">
+            These four analytical aspects describe citta; they are distinct from
+            the four conditions for arising discussed in section 5.
+          </p>
+        </section>
+        <section id="object">
+          <h2>2. Tâm and Cảnh (Citta and Ārammaṇa)</h2>
+          <p>
+            Whenever a citta arises, it experiences an object. Each individual
+            mind-moment experiences one object.
+          </p>
+          <div class="diagram">
+            <div class="tile">
+              <h3>Tâm</h3>
+              <small>Citta</small>
+              <p>Knowing the object</p>
+            </div>
+            <div class="arrow"><small>Knows</small>→</div>
+            <div class="tile gold">
+              <h3>Cảnh</h3>
+              <small>Ārammaṇa</small>
+              <p>That which is known</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Cảnh</th>
+                  <th>Pāli</th>
+                  <th>Object</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Cảnh sắc</td>
+                  <td>Rūpārammaṇa</td>
+                  <td>Visible form</td>
+                </tr>
+                <tr>
+                  <td>Cảnh thinh</td>
+                  <td>Saddārammaṇa</td>
+                  <td>Sound</td>
+                </tr>
+                <tr>
+                  <td>Cảnh khí</td>
+                  <td>Gandhārammaṇa</td>
+                  <td>Smell</td>
+                </tr>
+                <tr>
+                  <td>Cảnh vị</td>
+                  <td>Rasārammaṇa</td>
+                  <td>Taste</td>
+                </tr>
+                <tr>
+                  <td>Cảnh xúc</td>
+                  <td>Phoṭṭhabbārammaṇa</td>
+                  <td>Tangible object</td>
+                </tr>
+                <tr>
+                  <td>Cảnh pháp</td>
+                  <td>Dhammārammaṇa</td>
+                  <td>Mental object</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Mental objects include concepts, previous cittas, mental factors,
+            certain subtle material phenomena, and Nibbāna. A citta cannot
+            experience itself in its own arising moment, but a later citta can
+            take an earlier one as its object.
+          </p>
+        </section>
+        <section id="cetasika">
+          <h2>3. Tâm and Tâm sở (Citta and Cetasika)</h2>
+          <p>
+            <strong>Tâm</strong> knows the object. <strong>Tâm sở</strong> (Sở
+            hữu tâm) are associated mental factors that perform their own
+            particular functions in relation to the same object.
+          </p>
+          <div class="result">
+            Example: Seeing a mango and subsequently wanting it
+          </div>
+          <div class="arrow">↓</div>
+          <div class="grid">
+            <div class="tile">
+              <h3>Thọ (Vedanā)</h3>
+              <p>Experiences the feeling associated with the object.</p>
+            </div>
+            <div class="tile">
+              <h3>Tưởng (Saññā)</h3>
+              <p>Marks and recognizes the object.</p>
+            </div>
+            <div class="tile">
+              <h3>Tư (Cetanā)</h3>
+              <p>Coordinates associated phenomena and performs volition.</p>
+            </div>
+            <div class="tile red">
+              <h3>Tham (Lobha)</h3>
+              <p>Attaches to the object in a later greed-rooted citta.</p>
+            </div>
+          </div>
+          <p class="subtle">
+            This experience involves successive mental moments. Greed does not
+            accompany the initial eye-consciousness itself; it can arise later.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Relationship</th>
+                  <th>Meaning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Đồng sanh</td>
+                  <td>Arise together.</td>
+                </tr>
+                <tr>
+                  <td>Đồng diệt</td>
+                  <td>Cease together.</td>
+                </tr>
+                <tr>
+                  <td>Đồng cảnh</td>
+                  <td>Experience the same object.</td>
+                </tr>
+                <tr>
+                  <td>Đồng căn (đồng vật)</td>
+                  <td>Depend upon the same physical base, where applicable.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note">
+            <strong>Tâm không sanh riêng lẻ:</strong> Every citta arises
+            accompanied by mental factors.
+          </div>
+        </section>
+        <section id="momentary">
+          <h2>4. Tâm is momentary (Sát-na tâm)</h2>
+          <p>
+            Consciousness is not one permanent, uninterrupted entity. It is
+            described in Abhidhamma as successive individual mental moments
+            arising and ceasing with great rapidity.
+          </p>
+          <div class="timeline">
+            <div class="moment">
+              <strong>Sát-na 1</strong>
+              <div class="stages">
+                <span>Sanh</span><span>Trụ</span><span>Diệt</span>
+              </div>
+            </div>
+            <div class="moment">
+              <strong>Sát-na 2</strong>
+              <div class="stages">
+                <span>Sanh</span><span>Trụ</span><span>Diệt</span>
+              </div>
+            </div>
+            <div class="moment">
+              <strong>Sát-na 3</strong>
+              <div class="stages">
+                <span>Sanh</span><span>Trụ</span><span>Diệt</span>
+              </div>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Stage</th>
+                  <th>Pāli</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Sanh</td>
+                  <td>Uppāda</td>
+                  <td>Arising</td>
+                </tr>
+                <tr>
+                  <td>Trụ</td>
+                  <td>Ṭhiti</td>
+                  <td>Brief presence</td>
+                </tr>
+                <tr>
+                  <td>Diệt</td>
+                  <td>Bhaṅga</td>
+                  <td>Dissolution</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            When one citta ceases, another can arise when the relevant
+            conditions are present. Like individual frames of a movie, the rapid
+            sequence gives the appearance of continuity.
+          </p>
+          <ul>
+            <li>
+              <strong>Vô thường (Anicca):</strong> Consciousness continually
+              arises and ceases.
+            </li>
+            <li>
+              <strong>Khổ (Dukkha):</strong> Conditioned consciousness is
+              subject to arising and dissolution, and cannot provide permanent
+              satisfaction.
+            </li>
+            <li>
+              <strong>Vô ngã (Anattā):</strong> There is no permanent,
+              independent self behind consciousness.
+            </li>
+          </ul>
+        </section>
+        <section id="conditions">
+          <h2>5. Four conditions for the arising of Tâm (Bốn nhân sanh tâm)</h2>
+          <p>
+            Giác Chánh's <em>Vi Diệu Pháp Giảng Giải</em> introduces four
+            principal conditions relevant to the arising of consciousness:
+          </p>
+          <div class="grid">
+            <div class="tile purple">
+              <h3>Nghiệp quá khứ</h3>
+              <small>Atīta-kamma</small>
+              <p>Past kamma</p>
+            </div>
+            <div class="tile">
+              <h3>Sở hữu tâm</h3>
+              <small>Cetasika</small>
+              <p>Mental factors</p>
+            </div>
+            <div class="tile gold">
+              <h3>Cảnh</h3>
+              <small>Ārammaṇa</small>
+              <p>Object</p>
+            </div>
+            <div class="tile blue">
+              <h3>Vật</h3>
+              <small>Vatthu</small>
+              <p>Physical base</p>
+            </div>
+          </div>
+          <div class="arrow">↓</div>
+          <div class="result">Tâm sanh khởi — Arising of consciousness</div>
+          <p class="subtle">
+            A general introductory framework, not four universal requirements
+            for every citta.
+          </p>
+          <h3>5.1. Nghiệp quá khứ (Atīta-kamma) — Past kamma</h3>
+          <p>
+            Past wholesome and unwholesome volitional actions condition the
+            arising of resultant consciousness (Tâm quả — Vipāka citta).
+          </p>
+          <ul>
+            <li>
+              Past wholesome kamma conditions wholesome-resultant consciousness,
+              and unwholesome kamma conditions unwholesome-resultant
+              consciousness.
+            </li>
+            <li>
+              Kamma conditions rebirth-linking consciousness (Tâm tục sinh —
+              Paṭisandhi citta).
+            </li>
+            <li>
+              Past kamma also produces certain material phenomena, such as the
+              sensitive material bases of the senses.
+            </li>
+          </ul>
+          <div class="note">
+            <strong>Important:</strong> Not every citta is a direct result of
+            past kamma. Wholesome and unwholesome consciousness can constitute
+            new kamma; resultant consciousness is its fruit. Functional
+            consciousness (Kiriya) does not create new karmic results.
+          </div>
+          <h3>5.2. Sở hữu tâm (Cetasika) — Mental factors</h3>
+          <p>
+            Every citta arises with at least the seven universal mental factors
+            (Bảy tâm sở biến hành):
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Vietnamese</th>
+                  <th>Pāli</th>
+                  <th>Function</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Xúc</td>
+                  <td>Phassa</td>
+                  <td>Contact</td>
+                </tr>
+                <tr>
+                  <td>Thọ</td>
+                  <td>Vedanā</td>
+                  <td>Feeling</td>
+                </tr>
+                <tr>
+                  <td>Tưởng</td>
+                  <td>Saññā</td>
+                  <td>Perception</td>
+                </tr>
+                <tr>
+                  <td>Tư</td>
+                  <td>Cetanā</td>
+                  <td>Volition</td>
+                </tr>
+                <tr>
+                  <td>Nhất hành</td>
+                  <td>Ekaggatā</td>
+                  <td>One-pointedness</td>
+                </tr>
+                <tr>
+                  <td>Mạng quyền</td>
+                  <td>Jīvitindriya</td>
+                  <td>Mental life faculty</td>
+                </tr>
+                <tr>
+                  <td>Tác ý</td>
+                  <td>Manasikāra</td>
+                  <td>Attention</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Citta and its mental factors condition one another, including
+            through conascence condition (Đồng sanh duyên — Sahajāta-paccaya).
+          </p>
+          <h3>5.3. Cảnh (Ārammaṇa) — Object</h3>
+          <p>
+            The object provides what consciousness experiences.
+            Eye-consciousness experiences visible form, ear-consciousness
+            experiences sound, and mind-consciousness may experience mental
+            objects. The object supports citta through object condition (Cảnh
+            duyên — Ārammaṇa-paccaya).
+          </p>
+          <h3>5.4. Vật (Vatthu) — Physical base</h3>
+          <p>
+            In realms where materiality exists, the relevant material foundation
+            supports consciousness. Traditional Theravāda Abhidhamma identifies
+            six physical bases:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Vietnamese</th>
+                  <th>Pāli</th>
+                  <th>Base</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Nhãn vật</td>
+                  <td>Cakkhu-vatthu</td>
+                  <td>Eye sensitivity</td>
+                </tr>
+                <tr>
+                  <td>Nhĩ vật</td>
+                  <td>Sota-vatthu</td>
+                  <td>Ear sensitivity</td>
+                </tr>
+                <tr>
+                  <td>Tỷ vật</td>
+                  <td>Ghāna-vatthu</td>
+                  <td>Nose sensitivity</td>
+                </tr>
+                <tr>
+                  <td>Thiệt vật</td>
+                  <td>Jivhā-vatthu</td>
+                  <td>Tongue sensitivity</td>
+                </tr>
+                <tr>
+                  <td>Thân vật</td>
+                  <td>Kāya-vatthu</td>
+                  <td>Body sensitivity</td>
+                </tr>
+                <tr>
+                  <td>Ý vật</td>
+                  <td>Hadaya-vatthu</td>
+                  <td>Heart-base (traditional Abhidhamma concept)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note">
+            <strong>Exception:</strong> In the immaterial realms (Cõi vô sắc
+            giới), consciousness arises without a physical base because
+            materiality is absent. For a more comprehensive account of
+            conditional relations, study the 24 Duyên (Paccaya) of the Paṭṭhāna
+            (Bộ Duyên Hệ).
+          </div>
+          <div class="definition">
+            <strong lang="vi"
+              >Tâm không tự nhiên sanh khởi, mà phải nương vào các nhân duyên để
+              sanh khởi.</strong
+            >Consciousness arises dependent on conditions, illustrating
+            conditionality and non-self.
+          </div>
+        </section>
+        <section id="bell">
+          <h2>6. Practical example: Hearing a bell</h2>
+          <div class="grid">
+            <div class="tile purple">
+              <h3>Nghiệp quá khứ</h3>
+              <p>Conditions resultant ear-consciousness.</p>
+            </div>
+            <div class="tile">
+              <h3>Sở hữu tâm</h3>
+              <p>
+                Contact, feeling, perception and other universal factors arise
+                together with the citta.
+              </p>
+            </div>
+            <div class="tile gold">
+              <h3>Cảnh</h3>
+              <p>The sound of the bell (Cảnh thinh).</p>
+            </div>
+            <div class="tile blue">
+              <h3>Vật</h3>
+              <p>Ear sensitivity (Nhĩ vật).</p>
+            </div>
+          </div>
+          <div class="arrow">↓</div>
+          <div class="result">
+            Nhĩ thức (Sotaviññāṇa) — Hearing consciousness experiences sound.
+          </div>
+          <p class="subtle">
+            This diagram illustrates conditions for a specific moment of
+            hearing, not an exhaustive account of the ear-door cognitive
+            process.
+          </p>
+        </section>
+        <section id="types">
+          <h2>7. The different types of Tâm</h2>
+          <p>
+            Although all cittas share the characteristic of experiencing an
+            object, Abhidhamma distinguishes 89 types, or 121 in the expanded
+            classification.
+          </p>
+          <h3>Classification by nature (Jāti)</h3>
+          <div
+            class="bar"
+            role="img"
+            aria-label="12 unwholesome, 21 wholesome, 36 resultant, 20 functional"
+          >
+            <span style="flex: 12; background: #a54c43">12</span
+            ><span style="flex: 21; background: #547c5d">21</span
+            ><span style="flex: 36; background: #567b9d">36</span
+            ><span style="flex: 20; background: #806392">20</span>
+          </div>
+          <div class="legend">
+            <span style="--swatch: #a54c43">Bất thiện</span
+            ><span style="--swatch: #547c5d">Thiện</span
+            ><span style="--swatch: #567b9d">Quả</span
+            ><span style="--swatch: #806392">Duy tác</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Vietnamese / Pāli</th>
+                  <th>Explanation</th>
+                  <th class="num">Count</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Tâm bất thiện (Akusala)</td>
+                  <td>Rooted in greed, hatred, or delusion.</td>
+                  <td class="num">12</td>
+                </tr>
+                <tr>
+                  <td>Tâm thiện (Kusala)</td>
+                  <td>
+                    Wholesome; rooted in non-greed and non-hatred, with or
+                    without wisdom.
+                  </td>
+                  <td class="num">21</td>
+                </tr>
+                <tr>
+                  <td>Tâm quả (Vipāka)</td>
+                  <td>Arising as a result of kamma.</td>
+                  <td class="num">36</td>
+                </tr>
+                <tr>
+                  <td>Tâm duy tác (Kiriya)</td>
+                  <td>
+                    Functional consciousness without new karmic production.
+                  </td>
+                  <td class="num">20</td>
+                </tr>
+                <tr>
+                  <td><strong>Total</strong></td>
+                  <td></td>
+                  <td class="num"><strong>89</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Classification by sphere (Bhūmi)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Pāli</th>
+                  <th class="num">Count</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Tâm dục giới</td>
+                  <td>Kāmāvacara</td>
+                  <td class="num">54</td>
+                </tr>
+                <tr>
+                  <td>Tâm sắc giới</td>
+                  <td>Rūpāvacara</td>
+                  <td class="num">15</td>
+                </tr>
+                <tr>
+                  <td>Tâm vô sắc giới</td>
+                  <td>Arūpāvacara</td>
+                  <td class="num">12</td>
+                </tr>
+                <tr>
+                  <td>Tâm siêu thế</td>
+                  <td>Lokuttara</td>
+                  <td class="num">8</td>
+                </tr>
+                <tr>
+                  <td><strong>Total</strong></td>
+                  <td></td>
+                  <td class="num"><strong>89</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            These are two classifications of the same cittas. The expanded
+            system differentiates the eight supramundane cittas by five jhāna
+            levels, giving 40 instead of eight, for a total of 121.
+          </p>
+        </section>
+        <section id="greed">
+          <h2>8. Why are there eight greed-rooted cittas?</h2>
+          <p>
+            Of the twelve unwholesome cittas (12 tâm bất thiện), eight are
+            greed-rooted (Lobha-mūla), two hatred-rooted (Dosa-mūla), and two
+            delusion-rooted (Moha-mūla). The eight greed-rooted cittas are
+            distinguished by three criteria:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Criterion</th>
+                  <th>Alternatives</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Cảm thọ</td>
+                  <td>Joyful (Somanassa) or neutral (Upekkhā)</td>
+                </tr>
+                <tr>
+                  <td>Tà kiến</td>
+                  <td>Associated or dissociated from wrong view</td>
+                </tr>
+                <tr>
+                  <td>Trợ dẫn</td>
+                  <td>Unprompted (Asaṅkhārika) or prompted (Sasaṅkhārika)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="formula">2 × 2 × 2 = 8</div>
+          <p>
+            All eight cittas share the essential characteristic of knowing an
+            object and are associated with greed, but differ in their feeling,
+            association with wrong view, and promptedness.
+          </p>
+        </section>
+        <section id="insult">
+          <h2>9. Practical example: Hearing an insult</h2>
+          <ol class="steps">
+            <li>
+              <strong>Hearing the sound — Nhĩ thức</strong>Sotaviññāṇa
+              experiences the sound.
+            </li>
+            <li>
+              <strong>Recognizing the words</strong>Later mental processes
+              recognize and interpret what was said.
+            </li>
+            <li>
+              <strong>Reacting with anger — Tâm sân</strong>Dosa-mūla citta may
+              arise accompanied by hatred.
+            </li>
+            <li>
+              <strong>Recognizing the anger</strong>A subsequent wholesome
+              moment may observe the earlier anger with mindfulness and
+              understanding.
+            </li>
+            <li>
+              <strong>Responding with patience</strong>Wholesome consciousness
+              may arise accompanied by non-hatred and other wholesome factors.
+            </li>
+          </ol>
+          <p class="subtle">
+            A simplified illustration, not a complete analysis of the cognitive
+            process (Lộ tâm).
+          </p>
+          <p>
+            Under conventional truth (Tục đế), we might say, “I heard an insult,
+            became angry, and calmed myself down.” Under ultimate truth (Chân
+            đế), the experience is analyzed as conditioned mental and material
+            phenomena arising and ceasing.
+          </p>
+        </section>
+        <section id="realities">
+          <h2>10. Tâm within the four ultimate realities (Bốn pháp Chân đế)</h2>
+          <div class="grid">
+            <div class="tile">
+              <h3>Tâm (Citta)</h3>
+              <small>Consciousness</small>
+              <p>Experiences an object.</p>
+            </div>
+            <div class="tile purple">
+              <h3>Tâm sở (Cetasika)</h3>
+              <small>Mental factors</small>
+              <p>Accompany consciousness.</p>
+            </div>
+            <div class="tile blue">
+              <h3>Sắc pháp (Rūpa)</h3>
+              <small>Material phenomena</small>
+              <p>Do not experience objects.</p>
+            </div>
+            <div class="tile gold">
+              <h3>Niết-bàn (Nibbāna)</h3>
+              <small>Unconditioned reality</small>
+              <p>Does not arise or cease.</p>
+            </div>
+          </div>
+          <p>
+            Citta, cetasika and rūpa are conditioned phenomena; Nibbāna is
+            unconditioned.
+          </p>
+        </section>
+        <section id="summary">
+          <h2>11. Key principles to remember</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Vietnamese</th>
+                  <th>English</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Tâm có đặc tính biết cảnh.</td>
+                  <td>
+                    Consciousness has the characteristic of knowing an object.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Tâm luôn có cảnh.</td>
+                  <td>Consciousness always has an object.</td>
+                </tr>
+                <tr>
+                  <td>Tâm không sanh riêng lẻ mà luôn có tâm sở đồng sanh.</td>
+                  <td>
+                    Consciousness never arises without accompanying mental
+                    factors.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Mỗi sát-na tâm chỉ biết một cảnh.</td>
+                  <td>Each moment of consciousness experiences one object.</td>
+                </tr>
+                <tr>
+                  <td>Tâm sanh diệt theo duyên.</td>
+                  <td>
+                    Consciousness arises and ceases according to conditions.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Tâm là pháp hữu vi.</td>
+                  <td>Consciousness is a conditioned phenomenon.</td>
+                </tr>
+                <tr>
+                  <td>Tâm là vô thường, khổ và vô ngã.</td>
+                  <td>
+                    Consciousness is impermanent, unsatisfactory, and non-self.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Bốn nhân sanh tâm: nghiệp quá khứ, sở hữu tâm, cảnh và vật.
+                  </td>
+                  <td>
+                    Four principal conditions: past kamma, mental factors,
+                    object, physical base (with qualifications noted above).
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="definition">
+            <strong>Essential understanding</strong>Rather than viewing Tâm as a
+            permanent entity possessing consciousness, understand it as the
+            conditioned occurrence of consciousness itself.
+          </div>
+        </section>
+        <section id="references">
+          <h2>References &amp; further study</h2>
+          <ul class="sources">
+            <li>
+              Tỳ-kheo Giác Chánh,
+              <a
+                href="https://tamhoc.org/wp-content/uploads/2022/06/Vidieuphapgianggiai.tykheogiacchanh.tamhoc.org_.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><em>Vi Diệu Pháp Giảng Giải</em></a
+              >, PDF p. 15, particularly the four conditions for arising.
+            </li>
+            <li>
+              Bhikkhu Bodhi (ed.),
+              <a
+                href="https://bps.lk/olib/bp/bp304s_Bfodhi_Comprehensive_Manual_of_Abhidhamma.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><em>A Comprehensive Manual of Abhidhamma</em></a
+              >. Chapters I–IV (consciousness, mental factors, miscellaneous
+              classifications, cognitive process) and VIII (conditional
+              relations).
+            </li>
+            <li>
+              U Mehm Tin Mon,
+              <a
+                href="https://www.bodhinanda.org/assets/bodhipedia/20210215/the%20essence%20of%20buddha%20abhidhamma.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><em>The Essence of Buddha Abhidhamma</em></a
+              >, physical bases and their distribution across realms.
+            </li>
+          </ul>
+        </section>
+        <footer>
+          Theravāda Abhidhamma study notes · English explanations with
+          Vietnamese and Pāli terminology.
+        </footer>
+      </main>
+    </div>
+    <a href="#top" class="backtop" aria-label="Back to top" title="Back to top"
+      >↑</a
+    >
+  </body>
+</html>

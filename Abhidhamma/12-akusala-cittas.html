@@ -1,0 +1,1271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>12 Akusala Cittas — 12 Tâm Bất Thiện</title>
+    <style>
+      :root {
+        --paper: #fcfaf5;
+        --surface: #fffefa;
+        --ink: #282e29;
+        --muted: #57645c;
+        --green: #315c47;
+        --deep: #233f34;
+        --line: #dce2d7;
+        --gold: #ac813d;
+        --red: #a54c43;
+        --shadow: 0 5px 24px #233f340a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 24px;
+      }
+      body {
+        margin: 0;
+        font:
+          16px/1.7 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+      }
+      a {
+        color: var(--green);
+        text-underline-offset: 3px;
+      }
+      a:hover {
+        color: #896124;
+      }
+      header {
+        background: var(--deep);
+        color: #f9f5e8;
+        padding: 55px 24px 45px;
+        border-bottom: 5px solid #c8a569;
+      }
+      header .inner {
+        max-width: 1120px;
+        margin: auto;
+      }
+      header .eyebrow {
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.19em;
+        color: #dfc995;
+        font-weight: 700;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.25;
+      }
+      h1 {
+        font-family: Georgia, serif;
+        font-size: clamp(2.5rem, 6vw, 4.1rem);
+        font-weight: normal;
+        margin: 12px 0 9px;
+      }
+      header p {
+        margin: 0;
+        max-width: 780px;
+        color: #dfebdf;
+        font-size: 1.04rem;
+      }
+      .layout {
+        max-width: 1120px;
+        margin: 32px auto 70px;
+        display: grid;
+        grid-template-columns: 238px minmax(0, 1fr);
+        align-items: start;
+        gap: 28px;
+        padding: 0 22px;
+      }
+      nav {
+        position: sticky;
+        top: 22px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 18px;
+        box-shadow: var(--shadow);
+      }
+      nav h2 {
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        margin: 0 0 12px;
+        color: var(--muted);
+      }
+      nav a {
+        display: block;
+        font-size: 0.86rem;
+        line-height: 1.4;
+        text-decoration: none;
+        padding: 8px 9px;
+        border-radius: 6px;
+      }
+      nav a:hover {
+        background: #e8eee5;
+      }
+      main {
+        min-width: 0;
+      }
+      section {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 26px 30px;
+        margin-bottom: 20px;
+        box-shadow: var(--shadow);
+      }
+      section h2 {
+        color: var(--deep);
+        font-family: Georgia, serif;
+        font-size: 1.65rem;
+        margin: 0 0 15px;
+      }
+      h3 {
+        color: var(--green);
+        font-size: 1.12rem;
+        margin-top: 26px;
+      }
+      p {
+        margin: 12px 0;
+      }
+      ul,
+      ol {
+        padding-left: 25px;
+      }
+      li {
+        margin: 5px 0;
+      }
+      .definition {
+        font-size: 1.14rem;
+        border-left: 4px solid var(--gold);
+        background: #f5eddc;
+        padding: 17px 20px;
+        border-radius: 0 9px 9px 0;
+        margin: 18px 0;
+      }
+      .definition strong {
+        display: block;
+        color: var(--deep);
+      }
+      .note {
+        background: #edf3ed;
+        border: 1px solid #d7e4d7;
+        border-radius: 9px;
+        padding: 13px 16px;
+        margin: 16px 0;
+      }
+      .note strong {
+        color: var(--green);
+      }
+      .table-wrap {
+        overflow-x: auto;
+        margin: 16px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.93rem;
+        min-width: 420px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 11px 12px;
+        vertical-align: top;
+        border-bottom: 1px solid var(--line);
+      }
+      th {
+        color: white;
+        background: var(--green);
+        font-weight: 600;
+      }
+      tr:nth-child(even) td {
+        background: #f6f8f3;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      .num {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin: 17px 0;
+      }
+      .tile {
+        padding: 16px;
+        border-radius: 11px;
+        background: #eff3ec;
+        border: 1px solid #dce6da;
+      }
+      .tile h3 {
+        margin: 0 0 2px;
+        color: var(--deep);
+      }
+      .tile p {
+        font-size: 0.92rem;
+        margin: 7px 0 0;
+      }
+      .tile small {
+        display: block;
+        color: var(--muted);
+        font-size: 0.83rem;
+      }
+      .tile.gold {
+        background: #f7edda;
+        border-color: #eadcc0;
+      }
+      .tile.purple {
+        background: #f1e9f5;
+        border-color: #e3d8e9;
+      }
+      .tile.blue {
+        background: #e8eff7;
+        border-color: #d6e2eb;
+      }
+      .tile.red {
+        background: #f7e8e3;
+        border-color: #eed9d1;
+      }
+      .diagram {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin: 22px 0;
+      }
+      .diagram .tile {
+        text-align: center;
+        flex: 1;
+      }
+      .arrow {
+        color: var(--gold);
+        font-weight: bold;
+        font-size: 1.7rem;
+        text-align: center;
+      }
+      .arrow small {
+        display: block;
+        font-size: 0.74rem;
+        color: var(--muted);
+        font-weight: 500;
+      }
+      .center {
+        text-align: center;
+      }
+      .result {
+        border: 2px solid #88a38d;
+        border-radius: 10px;
+        text-align: center;
+        font-weight: 700;
+        padding: 16px;
+        background: #f3f7ee;
+        color: var(--deep);
+      }
+      .timeline {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin: 18px 0;
+      }
+      .moment {
+        border: 1px solid var(--line);
+        padding: 10px 7px;
+        border-radius: 8px;
+        text-align: center;
+        background: #f7f9f4;
+        font-size: 0.78rem;
+      }
+      .moment strong {
+        display: block;
+        color: var(--green);
+        font-size: 0.91rem;
+      }
+      .stages {
+        display: flex;
+        gap: 3px;
+        justify-content: center;
+        margin-top: 8px;
+      }
+      .stages span {
+        background: #ddebdc;
+        border-radius: 4px;
+        padding: 4px 6px;
+      }
+      .stages span:nth-child(2) {
+        background: #f1e7c9;
+      }
+      .stages span:nth-child(3) {
+        background: #eed9d2;
+      }
+      .bar {
+        display: flex;
+        border-radius: 8px;
+        overflow: hidden;
+        height: 36px;
+        margin-top: 18px;
+        color: white;
+        font-size: 0.86rem;
+        font-weight: 700;
+      }
+      .bar span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        font-size: 0.82rem;
+        margin: 10px 0 18px;
+      }
+      .legend span::before {
+        content: "";
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        background: var(--swatch);
+        border-radius: 2px;
+        margin-right: 6px;
+      }
+      .steps {
+        list-style: none;
+        padding: 0;
+        counter-reset: step;
+      }
+      .steps li {
+        counter-increment: step;
+        position: relative;
+        padding: 0 0 20px 42px;
+        margin: 0;
+        border-left: 2px solid #dbe6d8;
+        margin-left: 16px;
+      }
+      .steps li:last-child {
+        border-left-color: transparent;
+        padding-bottom: 0;
+      }
+      .steps li::before {
+        content: counter(step);
+        position: absolute;
+        left: -15px;
+        top: 0;
+        width: 28px;
+        height: 28px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        color: white;
+        background: var(--green);
+        font-size: 0.82rem;
+        font-weight: 700;
+      }
+      .steps strong {
+        display: block;
+      }
+      .subtle {
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      .formula {
+        text-align: center;
+        font-size: 1.6rem;
+        color: var(--green);
+        font-weight: 700;
+        background: #eff3ec;
+        padding: 12px;
+        border-radius: 8px;
+      }
+      .backtop {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        border-radius: 50%;
+        width: 44px;
+        height: 44px;
+        display: grid;
+        place-items: center;
+        text-decoration: none;
+        color: white;
+        background: var(--green);
+        font-size: 24px;
+        box-shadow: 0 3px 12px #233f3430;
+      }
+      .backtop:hover {
+        color: white;
+        background: var(--deep);
+      }
+      footer {
+        font-size: 0.86rem;
+        color: var(--muted);
+        padding: 0 6px;
+      }
+      .sources li {
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 760px) {
+        header {
+          padding: 35px 20px;
+        }
+        .layout {
+          display: block;
+          padding: 0 14px;
+          margin-top: 17px;
+        }
+        nav {
+          position: static;
+          margin-bottom: 16px;
+        }
+        nav a {
+          display: inline-block;
+          padding: 7px 9px;
+        }
+        section {
+          padding: 20px 17px;
+        }
+        section h2 {
+          font-size: 1.45rem;
+        }
+        .grid {
+          gap: 8px;
+        }
+        .tile {
+          padding: 12px;
+        }
+        .timeline {
+          gap: 4px;
+        }
+        .stages span {
+          padding: 3px;
+        }
+        .backtop {
+          right: 12px;
+          bottom: 12px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+          color: black;
+          font-size: 11pt;
+        }
+        header {
+          background: white;
+          color: black;
+          border-bottom: 2px solid #aaa;
+          padding: 10px 0;
+        }
+        header p,
+        header .eyebrow {
+          color: black;
+        }
+        nav,
+        .backtop {
+          display: none;
+        }
+        .layout {
+          display: block;
+          margin: 10px 0;
+          padding: 0;
+          max-width: none;
+        }
+        section {
+          box-shadow: none;
+          border: 0;
+          border-radius: 0;
+          padding: 10px 0;
+          break-inside: auto;
+        }
+        .tile,
+        table,
+        .diagram,
+        .timeline {
+          break-inside: avoid;
+        }
+        h2,
+        h3 {
+          break-after: avoid;
+        }
+        th {
+          background: #eee;
+          color: black;
+        }
+        .bar {
+          color: black;
+        }
+        a {
+          color: black;
+        }
+      }
+
+      /* Shared study-guide theme with the three akusala root colors. */
+      :root {
+        --greed: #805c1e;
+        --greed-bg: #f7edda;
+        --anger: #98473e;
+        --anger-bg: #f7e8e3;
+        --delusion: #66548a;
+        --delusion-bg: #f1e9f5;
+      }
+      header .subtitle {
+        font-size: clamp(1.05rem, 2vw, 1.32rem);
+        color: #dfc995;
+        margin-bottom: 11px;
+      }
+      small,
+      .muted,
+      .pali {
+        color: var(--muted);
+      }
+      .pali {
+        font-style: italic;
+        margin-top: -5px;
+      }
+      .callout {
+        background: #edf3ed;
+        border: 1px solid #d7e4d7;
+        border-left: 4px solid #709982;
+        padding: 14px 18px;
+        border-radius: 0 9px 9px 0;
+        margin: 16px 0;
+      }
+      .callout p:last-child,
+      .callout ul:last-child {
+        margin-bottom: 0;
+      }
+      .callout strong,
+      .note strong {
+        color: var(--green);
+      }
+      .root-grid,
+      .example-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin: 17px 0;
+      }
+      .root,
+      .example {
+        border: 1px solid var(--line);
+        padding: 16px;
+        border-radius: 11px;
+      }
+      .root {
+        text-align: center;
+      }
+      .root.greed,
+      .example.greed {
+        background: var(--greed-bg);
+        color: var(--greed);
+        border-color: #eadcc0;
+      }
+      .root.anger,
+      .example.anger {
+        background: var(--anger-bg);
+        color: var(--anger);
+        border-color: #eed9d1;
+      }
+      .root.delusion,
+      .example.delusion {
+        background: var(--delusion-bg);
+        color: var(--delusion);
+        border-color: #e3d8e9;
+      }
+      .root .count {
+        display: block;
+        font-family: Georgia, serif;
+        font-size: 2.65rem;
+        line-height: 1.15;
+        font-weight: 700;
+        margin-bottom: 5px;
+      }
+      .root .label {
+        display: block;
+        font-size: 1.15rem;
+        font-weight: 700;
+      }
+      .root span span + span {
+        display: block;
+      }
+      .root span {
+        overflow-wrap: break-word;
+      }
+      .example strong {
+        display: block;
+      }
+      .example p {
+        font-size: 0.92rem;
+        margin: 7px 0 0;
+        color: var(--ink);
+      }
+      .formula {
+        font-size: 1.12rem;
+        background: var(--greed-bg);
+        color: var(--greed);
+        padding: 16px;
+      }
+      .num {
+        text-align: center;
+        width: 48px;
+      }
+      nav a:focus-visible,
+      .backtop:focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 3px;
+      }
+      @media (max-width: 760px) {
+        .root-grid,
+        .example-grid {
+          gap: 8px;
+        }
+        .root,
+        .example {
+          padding: 13px;
+        }
+        .root .count {
+          font-size: 2.2rem;
+        }
+      }
+      @media (max-width: 460px) {
+        .root-grid,
+        .example-grid {
+          grid-template-columns: 1fr;
+        }
+        .root {
+          display: flex;
+          align-items: center;
+          gap: 15px;
+          text-align: left;
+        }
+        .root .count {
+          min-width: 44px;
+          margin: 0;
+        }
+      }
+      @media print {
+        .root,
+        .example,
+        .callout,
+        .note {
+          break-inside: avoid;
+        }
+        thead {
+          display: table-header-group;
+        }
+        * {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <header>
+      <div class="inner">
+        <div class="eyebrow">Theravāda Buddhism · Vi Diệu Pháp</div>
+        <h1>12 Akusala Cittas</h1>
+        <p class="subtitle">12 Tâm Bất Thiện — Dvādasākusala Cittāni</p>
+        <p>
+          The twelve unwholesome types of consciousness are classified by their
+          associated roots: greed, aversion and delusion. Understanding the
+          classification helps us recognize unwholesome mental states as they
+          arise.
+        </p>
+      </div>
+    </header>
+    <div class="layout">
+      <nav aria-label="Table of contents">
+        <h2>Contents</h2>
+        <a href="#roots">1. Three unwholesome roots</a>
+        <a href="#lobha">2. Eight greed-rooted cittas</a>
+        <a href="#dosa">3. Two anger-rooted cittas</a>
+        <a href="#moha">4. Two delusion-rooted cittas</a>
+        <a href="#interaction">5. How the roots interact</a>
+        <a href="#cetasika">6. Mental factors</a>
+        <a href="#summary">7. Key principles & summary</a>
+        <a href="#references">References</a>
+      </nav>
+      <main>
+        <section id="roots">
+          <h2>1. The three unwholesome roots — Tam Bất Thiện Căn</h2>
+          <div
+            class="bar"
+            role="img"
+            aria-label="8 greed-rooted cittas, 2 aversion-rooted cittas, 2 delusion-rooted cittas"
+          >
+            <span style="flex: 8; background: #99742f">8</span
+            ><span style="flex: 2; background: #a54c43">2</span
+            ><span style="flex: 2; background: #806392">2</span>
+          </div>
+          <div class="root-grid">
+            <div class="root greed">
+              <span class="count">8</span
+              ><span><span class="label">Lobha</span>Greed · Tâm tham</span>
+            </div>
+            <div class="root anger">
+              <span class="count">2</span
+              ><span><span class="label">Dosa</span>Aversion · Tâm sân</span>
+            </div>
+            <div class="root delusion">
+              <span class="count">2</span
+              ><span><span class="label">Moha</span>Delusion · Tâm si</span>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Nature of the mind</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Lobha</td>
+                  <td>Tham</td>
+                  <td>Clinging to an object</td>
+                </tr>
+                <tr>
+                  <td>Dosa</td>
+                  <td>Sân</td>
+                  <td>Rejecting or resisting an object</td>
+                </tr>
+                <tr>
+                  <td>Moha</td>
+                  <td>Si</td>
+                  <td>Failing to understand reality</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>Important principle:</strong> Moha accompanies all twelve
+            unwholesome cittas. Lobha and dosa do not arise together in the same
+            citta.
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Consciousness</th>
+                  <th>Roots present</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>8 Lobha-mūla cittas</td>
+                  <td>Lobha + Moha</td>
+                </tr>
+                <tr>
+                  <td>2 Dosa-mūla cittas</td>
+                  <td>Dosa + Moha</td>
+                </tr>
+                <tr>
+                  <td>2 Moha-mūla cittas</td>
+                  <td>Moha alone</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section id="lobha">
+          <h2>2. The eight greed-rooted cittas — 8 Tâm Tham</h2>
+          <p class="pali">Lobhamūla-citta</p>
+          <p>
+            Greed includes not only wanting material possessions, but also
+            craving, attachment, sensual desire and clinging to people,
+            experiences or beliefs. The eight types are formed by three
+            classifications.
+          </p>
+          <h3>A. Feeling — Thọ (Vedanā)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Meaning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Somanassa</td>
+                  <td>Thọ hỷ</td>
+                  <td>Pleasant mental feeling</td>
+                </tr>
+                <tr>
+                  <td>Upekkhā</td>
+                  <td>Thọ xả</td>
+                  <td>Neutral feeling</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note">
+            <strong>Example:</strong> You see a new phone. With thọ hỷ, you
+            excitedly desire it. With thọ xả, you desire it without particular
+            excitement. Both can involve attachment.
+          </div>
+          <h3>B. Wrong view — Tà kiến (Diṭṭhi)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Meaning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Diṭṭhigata-sampayutta</td>
+                  <td>Hợp tà kiến</td>
+                  <td>Associated with wrong view</td>
+                </tr>
+                <tr>
+                  <td>Diṭṭhigata-vippayutta</td>
+                  <td>Ly tà kiến</td>
+                  <td>Dissociated from wrong view</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note">
+            <strong>Example:</strong> A person desires someone else's
+            belongings. With hợp tà kiến, they may believe stealing has no
+            unwholesome kammic consequences. With ly tà kiến, attachment arises
+            without that wrong view.
+          </div>
+          <p>
+            <strong>Note:</strong> Absence of wrong view does not automatically
+            mean wisdom (paññā) is present.
+          </p>
+          <h3>C. Prompting — Trợ</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Meaning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Asaṅkhārika</td>
+                  <td>Vô trợ</td>
+                  <td>Unprompted</td>
+                </tr>
+                <tr>
+                  <td>Sasaṅkhārika</td>
+                  <td>Hữu trợ</td>
+                  <td>Prompted</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <ul>
+            <li><strong>Vô trợ:</strong> Attachment arises spontaneously.</li>
+            <li>
+              <strong>Hữu trợ:</strong> Attachment arises through encouragement,
+              persuasion or one's own deliberate prompting.
+            </li>
+          </ul>
+          <div class="formula">
+            2 Feelings × 2 Views × 2 Promptings = 8 Lobha-mūla Cittas
+          </div>
+          <h3>All eight types</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th class="num">No.</th>
+                  <th>Vietnamese</th>
+                  <th>Feeling</th>
+                  <th>Wrong view</th>
+                  <th>Prompted</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="num">1</td>
+                  <td>Thọ hỷ, hợp tà, vô trợ</td>
+                  <td>Joy</td>
+                  <td>Yes</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td class="num">2</td>
+                  <td>Thọ hỷ, hợp tà, hữu trợ</td>
+                  <td>Joy</td>
+                  <td>Yes</td>
+                  <td>Yes</td>
+                </tr>
+                <tr>
+                  <td class="num">3</td>
+                  <td>Thọ hỷ, ly tà, vô trợ</td>
+                  <td>Joy</td>
+                  <td>No</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td class="num">4</td>
+                  <td>Thọ hỷ, ly tà, hữu trợ</td>
+                  <td>Joy</td>
+                  <td>No</td>
+                  <td>Yes</td>
+                </tr>
+                <tr>
+                  <td class="num">5</td>
+                  <td>Thọ xả, hợp tà, vô trợ</td>
+                  <td>Neutral</td>
+                  <td>Yes</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td class="num">6</td>
+                  <td>Thọ xả, hợp tà, hữu trợ</td>
+                  <td>Neutral</td>
+                  <td>Yes</td>
+                  <td>Yes</td>
+                </tr>
+                <tr>
+                  <td class="num">7</td>
+                  <td>Thọ xả, ly tà, vô trợ</td>
+                  <td>Neutral</td>
+                  <td>No</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td class="num">8</td>
+                  <td>Thọ xả, ly tà, hữu trợ</td>
+                  <td>Neutral</td>
+                  <td>No</td>
+                  <td>Yes</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted">
+            A Pāli naming example: Somanassa-sahagataṃ diṭṭhigata-sampayuttaṃ
+            asaṅkhārikaṃ (No. 1).
+          </p>
+        </section>
+        <section id="dosa">
+          <h2>3. The two anger-rooted cittas — 2 Tâm Sân</h2>
+          <p class="pali">Dosamūla-citta</p>
+          <p>
+            Dosa is broader than anger. It encompasses aversion, resentment,
+            hatred, irritation, fear and other forms of mental resistance.
+          </p>
+          <p>Both anger-rooted cittas share two characteristics:</p>
+          <ul>
+            <li>
+              <strong>Domanassa (Thọ ưu):</strong> Unpleasant mental feeling.
+            </li>
+            <li>
+              <strong>Paṭigha (Phẫn):</strong> Aversion or mental resistance.
+            </li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th class="num">No.</th>
+                  <th>Vietnamese</th>
+                  <th>Meaning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="num">9</td>
+                  <td>Tâm sân thọ ưu hợp phẫn vô trợ</td>
+                  <td>Unprompted aversion</td>
+                </tr>
+                <tr>
+                  <td class="num">10</td>
+                  <td>Tâm sân thọ ưu hợp phẫn hữu trợ</td>
+                  <td>Prompted aversion</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note">
+            <strong>Vô trợ:</strong> During a volleyball match, a teammate makes
+            a mistake and you immediately become irritated.<br /><strong
+              >Hữu trợ:</strong
+            >
+            You initially remain calm, but after someone repeatedly blames your
+            teammate, anger arises in you.
+          </div>
+          <h3>Why only two?</h3>
+          <p>
+            Dosa-rooted consciousness is always accompanied by unpleasant mental
+            feeling, with no associated wrong view. Only the prompting
+            classification varies.
+          </p>
+          <div
+            class="formula"
+            style="color: var(--anger); background: var(--anger-bg)"
+          >
+            1 Feeling × 1 Association × 2 Promptings = 2 Dosa-mūla Cittas
+          </div>
+          <div class="callout">
+            <strong>Distinction:</strong> Physical pain (dukkha) and mental
+            displeasure (domanassa) are not the same. Physical pain does not
+            necessarily mean that dosa has arisen.
+          </div>
+        </section>
+        <section id="moha">
+          <h2>4. The two delusion-rooted cittas — 2 Tâm Si</h2>
+          <p class="pali">Mohamūla-citta</p>
+          <p>
+            Moha obscures comprehension of phenomena according to their true
+            nature, including impermanence (anicca), suffering (dukkha),
+            non-self (anattā) and the Four Noble Truths.
+          </p>
+          <p>
+            These two cittas are accompanied by neutral feeling and are
+            distinguished by the associated mental factors.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th class="num">No.</th>
+                  <th>Vietnamese</th>
+                  <th>Associated factor</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="num">11</td>
+                  <td>Tâm si thọ xả hợp hoài nghi</td>
+                  <td>Vicikicchā (doubt)</td>
+                </tr>
+                <tr>
+                  <td class="num">12</td>
+                  <td>Tâm si thọ xả hợp phóng dật</td>
+                  <td>Uddhacca (restlessness)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>11. Vicikicchā — Hoài nghi</h3>
+          <p>Delusion accompanied by obstructive doubt or indecision.</p>
+          <ul>
+            <li>Persistent doubt concerning the Buddha, Dhamma and Saṅgha.</li>
+            <li>
+              Uncertainty concerning kamma and its consequences that obstructs
+              practice.
+            </li>
+          </ul>
+          <p>
+            Intelligently questioning a teaching to develop understanding is not
+            necessarily vicikicchā.
+          </p>
+          <h3>12. Uddhacca — Phóng dật</h3>
+          <p>
+            Delusion accompanied by mental agitation or restlessness, without
+            greed, aversion or doubt present in that citta.
+          </p>
+          <div class="note">
+            <strong>Example:</strong> During meditation, the mind wanders
+            aimlessly between objects without clear awareness.
+          </div>
+          <div class="callout">
+            Both are rooted in moha alone and accompanied by neutral feeling
+            (upekkhā).
+          </div>
+        </section>
+        <section id="interaction">
+          <h2>5. How the three roots interact</h2>
+          <p>Consider a volleyball match:</p>
+          <div class="example-grid">
+            <div class="example greed">
+              <strong>Lobha — Tham</strong>
+              <p>
+                You become attached to winning, praise or recognition as the
+                best player.
+              </p>
+            </div>
+            <div class="example anger">
+              <strong>Dosa — Sân</strong>
+              <p>
+                After losing a point, you become irritated and blame your
+                teammates.
+              </p>
+            </div>
+            <div class="example delusion">
+              <strong>Moha — Si</strong>
+              <p>
+                You fail to recognize the impermanent nature of success,
+                failure, praise and criticism.
+              </p>
+            </div>
+          </div>
+          <p>
+            These mental states can follow one another very rapidly. However,
+            greed and aversion cannot coexist within the same moment of
+            consciousness.
+          </p>
+          <p>
+            Wanting to improve your volleyball skills is not necessarily lobha.
+            A wholesome desire to develop skill can involve
+            <em>chanda</em> (dục), rather than craving or attachment.
+          </p>
+        </section>
+        <section id="cetasika">
+          <h2>6. Relationship with Cetasika — Tâm Sở</h2>
+          <p>
+            It is important to distinguish consciousness (citta) from its
+            associated mental factors (cetasika). Four universal unwholesome
+            mental factors (<em>Sabbākusala-sādhāraṇa cetasikas</em>) accompany
+            every unwholesome citta.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pāli</th>
+                  <th>Vietnamese</th>
+                  <th>Meaning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Moha</td>
+                  <td>Si</td>
+                  <td>Delusion</td>
+                </tr>
+                <tr>
+                  <td>Ahirika</td>
+                  <td>Vô tàm</td>
+                  <td>Lack of moral shame</td>
+                </tr>
+                <tr>
+                  <td>Anottappa</td>
+                  <td>Vô quý</td>
+                  <td>Lack of moral dread</td>
+                </tr>
+                <tr>
+                  <td>Uddhacca</td>
+                  <td>Phóng dật</td>
+                  <td>Mental restlessness</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            All four are present in each of the twelve unwholesome cittas. Thus,
+            delusion accompanies greed and anger, and restlessness is present in
+            all twelve, not only the twelfth type.
+          </p>
+        </section>
+        <section id="summary">
+          <h2>7. Summary for memorization</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Citta</th>
+                  <th>Feeling (Thọ)</th>
+                  <th>Associated factor</th>
+                  <th>Prompting</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>8 Tâm tham</td>
+                  <td>Hỷ / Xả</td>
+                  <td>Hợp tà / Ly tà</td>
+                  <td>Vô trợ / Hữu trợ</td>
+                </tr>
+                <tr>
+                  <td>2 Tâm sân</td>
+                  <td>Ưu</td>
+                  <td>Hợp phẫn</td>
+                  <td>Vô trợ / Hữu trợ</td>
+                </tr>
+                <tr>
+                  <td>2 Tâm si</td>
+                  <td>Xả</td>
+                  <td>Hoài nghi / Phóng dật</td>
+                  <td>—</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>A simple way to remember:</strong>
+            <ul>
+              <li><strong>Lobha:</strong> The mind clings.</li>
+              <li><strong>Dosa:</strong> The mind resists.</li>
+              <li><strong>Moha:</strong> The mind fails to understand.</li>
+            </ul>
+          </div>
+          <p>
+            The purpose of studying these twelve cittas is not merely
+            memorization, but developing the ability to recognize unwholesome
+            mental states as they arise without identifying them as a permanent
+            self.
+          </p>
+          <p>
+            <strong>Next topic:</strong> The fourteen unwholesome mental factors
+            — 14 Tâm Sở Bất Thiện.
+          </p>
+        </section>
+        <section id="references">
+          <h2>References</h2>
+          <ol>
+            <li>
+              Nārada Mahāthera,
+              <a
+                href="https://www.abhidhamma.org/wp-content/uploads/2022/05/abhidhamma.pdf"
+                >A Manual of Abhidhamma</a
+              >, Chapter I.
+            </li>
+            <li>
+              Bhikkhu Bodhi (ed.),
+              <a
+                href="https://www.abhidhamma.org/wp-content/uploads/2025/05/bp304s_Bfodhi_Comprehensive_Manual_of_Abhidhamma.pdf"
+                >A Comprehensive Manual of Abhidhamma</a
+              >, Chapters I–II.
+            </li>
+            <li>
+              Hòa thượng Bửu Chánh,
+              <a
+                href="https://phuocson.org/wp-content/uploads/2023/07/giao-trinh-Abhidhamma-vi-dieu-phap-so-cap-hoa-thuong-buu-chanh-2.pdf"
+                >Giáo trình Abhidhamma – Vi Diệu Pháp Sơ Cấp</a
+              >, Bài 2: Gồm Pháp.
+            </li>
+          </ol>
+        </section>
+        <footer>Theravāda Abhidhamma study notes · 12 Akusala Cittas.</footer>
+      </main>
+    </div>
+
+    <a href="#top" class="backtop" title="Back to top" aria-label="Back to top"
+      >↑</a
+    >
+  </body>
+</html>

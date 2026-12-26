@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="English, Vietnamese and Pāli study notes on Theravāda Abhidhamma."
+    />
+    <title>Abhidhamma | Study Topics</title>
+    <style>
+      :root {
+        --paper: #fcfaf5;
+        --surface: #fffefa;
+        --ink: #282e29;
+        --muted: #57645c;
+        --green: #315c47;
+        --deep: #233f34;
+        --line: #dce2d7;
+        --gold: #ac813d;
+        --shadow: 0 5px 24px #233f340a;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          16px/1.7 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+      }
+      header {
+        background: var(--deep);
+        color: #f9f5e8;
+        padding: 55px 24px 45px;
+        border-bottom: 5px solid #c8a569;
+      }
+      .inner,
+      main {
+        max-width: 1120px;
+        margin: auto;
+      }
+      .eyebrow {
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.19em;
+        color: #dfc995;
+        font-weight: 700;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.25;
+      }
+      h1 {
+        font-family: Georgia, serif;
+        font-size: clamp(2.5rem, 6vw, 4.1rem);
+        font-weight: normal;
+        margin: 12px 0 9px;
+      }
+      header p {
+        margin: 0;
+        max-width: 780px;
+        color: #dfebdf;
+        font-size: 1.04rem;
+      }
+
+      main {
+        padding: 34px 24px 65px;
+      }
+      .section-heading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-bottom: 15px;
+      }
+      h2 {
+        font-family: Georgia, serif;
+        font-size: 1.75rem;
+        color: var(--deep);
+        margin: 0;
+      }
+      .count {
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+
+      .search {
+        margin-bottom: 22px;
+      }
+      .search label {
+        display: block;
+        margin-bottom: 6px;
+        color: var(--muted);
+        font-size: 0.86rem;
+        font-weight: 600;
+      }
+      .search input {
+        width: 100%;
+        max-width: 440px;
+        padding: 12px 15px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        background: var(--surface);
+        color: var(--ink);
+        font: inherit;
+      }
+      .search input:focus-visible,
+      a:focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 3px;
+      }
+      .topic-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+      .topic {
+        display: flex;
+        flex-direction: column;
+        min-height: 210px;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 26px;
+        background: var(--surface);
+        color: var(--ink);
+        text-decoration: none;
+        box-shadow: var(--shadow);
+        transition:
+          border-color 0.15s,
+          box-shadow 0.15s,
+          transform 0.15s;
+      }
+      .topic:hover {
+        border-color: var(--gold);
+        box-shadow: 0 8px 25px #233f3417;
+        transform: translateY(-2px);
+      }
+      .topic h3 {
+        margin: 0 0 4px;
+        font-family: Georgia, serif;
+        font-size: 1.45rem;
+        color: var(--deep);
+      }
+      .topic .subtitle {
+        font-weight: 600;
+        color: var(--green);
+        font-size: 0.94rem;
+      }
+      .topic p {
+        margin: 14px 0 20px;
+        color: var(--muted);
+      }
+      .topic .open {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        border-top: 1px solid var(--line);
+        padding-top: 14px;
+        margin-top: auto;
+        color: var(--green);
+        font-size: 0.89rem;
+        font-weight: 700;
+      }
+      .topic .open span:last-child {
+        color: var(--gold);
+        font-size: 1.2rem;
+      }
+      .empty {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 18px;
+        color: var(--muted);
+      }
+      [hidden] {
+        display: none !important;
+      }
+      footer {
+        margin-top: 36px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.86rem;
+      }
+      @media (max-width: 650px) {
+        header {
+          padding: 35px 20px;
+        }
+        main {
+          padding: 24px 16px 40px;
+        }
+        .topic-grid {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+        .topic {
+          min-height: auto;
+          padding: 21px;
+        }
+        h2 {
+          font-size: 1.45rem;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .topic {
+          transition: none;
+        }
+        .topic:hover {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="inner">
+        <div class="eyebrow">Theravāda Buddhism · Study Notes</div>
+        <h1>Abhidhamma <em>(Vi Diệu Pháp)</em></h1>
+        <p>
+          Study the nature of consciousness, mental factors, and other ultimate
+          realities through English explanations with Vietnamese and Pāli
+          terminology.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="topics-heading">
+        <div class="section-heading">
+          <h2 id="topics-heading">Study Topics</h2>
+          <span id="topic-count" class="count" role="status">2 topics</span>
+        </div>
+
+        <div class="search" id="search-panel" hidden>
+          <label for="topic-search">Find a topic</label>
+          <input
+            id="topic-search"
+            type="search"
+            placeholder="Search English, Vietnamese or Pāli…"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="topic-grid" id="topics">
+          <!-- General Overview of Abhidhamma -->
+          <a class="topic" href="abhidhamma-overview.html">
+            <h3>General Overview of Abhidhamma</h3>
+            <span class="subtitle" lang="vi">Tổng Quan Vi Diệu Pháp</span>
+            <p>
+              An introduction to Abhidhamma, the four ultimate realities, the
+              seven canonical books, and the nine chapters of the Abhidhammattha
+              Saṅgaha.
+            </p>
+            <div class="open">
+              <span>Read topic</span>
+              <span aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- Topic: Classification of Beings -->
+          <a class="topic" href="types-of-beings.html">
+            <h3>Classification of Beings (Puggala)</h3>
+            <span class="subtitle" lang="vi">Phân Loại Chúng Sinh</span>
+            <p>
+              The four types of beings based on rebirth-consciousness: Khổ vô
+              nhân, Lạc vô nhân, Nhị nhân, and Tam nhân. Includes the six roots,
+              19 rebirth-consciousnesses, and 12 types of individuals.
+            </p>
+            <div class="open">
+              <span>Read topic</span>
+              <span aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- Understanding Citta -->
+          <a class="topic" href="understanding-citta.html">
+            <h3>Understanding Tâm (Citta)</h3>
+            <span class="subtitle" lang="vi">Tâm · Consciousness</span>
+            <p>
+              The nature of consciousness, its objects, associated mental
+              factors, momentary arising and cessation, and the four principal
+              conditions for its arising.
+            </p>
+            <div class="open">
+              <span>Read topic</span><span aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- Akusala Cittas -->
+          <a class="topic" href="12-akusala-cittas.html">
+            <h3>12 Akusala Cittas</h3>
+            <span class="subtitle" lang="vi">12 Tâm Bất Thiện</span>
+            <p>
+              The twelve unwholesome types of consciousness: eight greed-rooted
+              (Lobha), two aversion-rooted (Dosa), and two delusion-rooted
+              (Moha).
+            </p>
+            <div class="open">
+              <span>Read topic</span><span aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- Add more topics here by copying a topic card above.
+             Update the href to match the new HTML file's exact name. -->
+        </div>
+        <p class="empty" id="no-results" hidden>No topics match your search.</p>
+      </section>
+
+      <footer>
+        Theravāda Abhidhamma study notes · English, Vietnamese &amp; Pāli
+      </footer>
+    </main>
+
+    <script>
+      const searchPanel = document.getElementById("search-panel");
+      const search = document.getElementById("topic-search");
+      const topics = Array.from(document.querySelectorAll("#topics .topic"));
+      const count = document.getElementById("topic-count");
+      const empty = document.getElementById("no-results");
+
+      function normalize(text) {
+        return text
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .replace(/đ/g, "d")
+          .trim();
+      }
+
+      const entries = topics.map((card) => ({
+        card,
+        text: normalize(card.textContent + " " + card.getAttribute("href")),
+      }));
+
+      function filterTopics() {
+        const words = normalize(search.value).split(/\s+/).filter(Boolean);
+        let visible = 0;
+        for (const { card, text } of entries) {
+          card.hidden = !words.every((word) => text.includes(word));
+          if (!card.hidden) visible++;
+        }
+        count.textContent = words.length
+          ? visible + " of " + topics.length + " topics"
+          : topics.length + (topics.length === 1 ? " topic" : " topics");
+        empty.hidden = visible !== 0;
+      }
+
+      searchPanel.hidden = false;
+      search.addEventListener("input", filterTopics);
+      filterTopics();
+    </script>
+  </body>
+</html>

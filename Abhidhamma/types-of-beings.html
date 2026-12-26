@@ -1,0 +1,1557 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Theravāda Abhidhamma study notes on rootless, two-rooted, and three-rooted individuals."
+    />
+    <title>Classification of Beings (Puggala) | Abhidhamma Notes</title>
+    <style>
+      :root {
+        --bg: #f7f4ed;
+        --paper: #fffdf8;
+        --ink: #2c2924;
+        --muted: #6e665a;
+        --line: #e4dccd;
+        --accent: #8c5527;
+        --accent-light: #f4e9d7;
+        --red: #994841;
+        --red-bg: #fbefed;
+        --gold: #98691f;
+        --gold-bg: #fcf4df;
+        --blue: #365d8c;
+        --blue-bg: #eaf1fa;
+        --green: #336b51;
+        --green-bg: #eaf3ed;
+        --shadow: 0 5px 24px #49320d08;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 24px;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+      a {
+        color: var(--accent);
+      }
+      a:hover {
+        text-decoration: none;
+      }
+      a:focus-visible {
+        outline: 3px solid #baa071;
+        outline-offset: 4px;
+      }
+      main {
+        max-width: 1080px;
+        margin: auto;
+        padding: 32px 24px 72px;
+      }
+      .hero {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-top: 5px solid var(--accent);
+        padding: 38px 42px 34px;
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+      }
+      .eyebrow {
+        color: var(--accent);
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.085em;
+        text-transform: uppercase;
+        margin: 0 0 10px;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.25;
+      }
+      h1 {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(2rem, 4.6vw, 3.2rem);
+        margin: 0 0 12px;
+        letter-spacing: -0.03em;
+      }
+      header p:last-child {
+        margin-bottom: 0;
+      }
+      .subtitle {
+        font-size: 1.08rem;
+        color: var(--muted);
+        margin: 0;
+      }
+      .pali {
+        font-style: italic;
+      }
+      .toc {
+        margin: 22px 0;
+        background: var(--paper);
+        border: 1px solid var(--line);
+        padding: 23px 28px;
+        border-radius: 12px;
+      }
+      .toc h2 {
+        font-size: 1rem;
+        margin: 0 0 12px;
+      }
+      .toc ol {
+        margin: 0;
+        padding-left: 23px;
+        columns: 2;
+        column-gap: 42px;
+      }
+      .toc li {
+        break-inside: avoid;
+        margin: 4px 0;
+      }
+      .toc a {
+        text-decoration: none;
+      }
+      .toc a:hover {
+        text-decoration: underline;
+      }
+      section {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        box-shadow: var(--shadow);
+        border-radius: 12px;
+        padding: 30px 34px;
+        margin: 22px 0;
+      }
+      h2 {
+        font-size: 1.48rem;
+        margin: 0 0 19px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--line);
+        color: #52371f;
+      }
+      h3 {
+        font-size: 1.17rem;
+        margin: 26px 0 10px;
+      }
+      p {
+        margin: 12px 0;
+      }
+      ul,
+      ol {
+        padding-left: 24px;
+      }
+      li {
+        margin: 4px 0;
+      }
+      .note {
+        background: var(--accent-light);
+        border-left: 4px solid var(--accent);
+        padding: 13px 17px;
+        border-radius: 0 8px 8px 0;
+        margin: 17px 0;
+      }
+      .note p {
+        margin: 0;
+      }
+      .table-scroll {
+        overflow-x: auto;
+        margin: 16px 0;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        text-align: left;
+      }
+      th,
+      td {
+        padding: 12px 15px;
+        vertical-align: top;
+        border-bottom: 1px solid var(--line);
+      }
+      th {
+        background: #f2ebdf;
+        color: #57432e;
+        font-size: 0.88rem;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      tbody tr:nth-child(even) {
+        background: #faf7f0;
+      }
+      .center {
+        text-align: center;
+      }
+      .nowrap {
+        white-space: nowrap;
+      }
+      .small {
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+      .root-grid,
+      .realm-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        margin: 16px 0;
+      }
+      .root-card,
+      .realm {
+        border: 1px solid var(--line);
+        padding: 17px 19px;
+        border-radius: 10px;
+      }
+      .root-card h3 {
+        margin: 0 0 9px;
+        font-size: 1rem;
+      }
+      .root-card dl {
+        margin: 0;
+      }
+      .root-card dt {
+        font-weight: 650;
+        margin-top: 10px;
+      }
+      .root-card dd {
+        margin: 0;
+        color: var(--muted);
+      }
+      .bad {
+        background: var(--red-bg);
+        border-color: #e9cac5;
+      }
+      .good {
+        background: var(--green-bg);
+        border-color: #c9dfce;
+      }
+      .type {
+        margin: 24px 0;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      .type-heading {
+        padding: 20px 22px;
+        border-bottom: 1px solid var(--line);
+      }
+      .type-heading h3 {
+        margin: 0 0 4px;
+        font-size: 1.3rem;
+      }
+      .type-heading p {
+        margin: 0;
+      }
+      .type-body {
+        padding: 20px 22px 24px;
+      }
+      .type-body p:first-child {
+        margin-top: 0;
+      }
+      .type-body h4 {
+        margin: 20px 0 6px;
+        font-size: 1rem;
+      }
+      .type-body ul {
+        margin: 7px 0;
+      }
+      .red {
+        background: var(--red-bg);
+        color: var(--red);
+      }
+      .gold {
+        background: var(--gold-bg);
+        color: var(--gold);
+      }
+      .blue {
+        background: var(--blue-bg);
+        color: var(--blue);
+      }
+      .green {
+        background: var(--green-bg);
+        color: var(--green);
+      }
+      .tag {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 3px 12px;
+        border-radius: 999px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        border: 1px solid currentColor;
+      }
+      .tree {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        text-align: center;
+        margin: 20px 0 24px;
+      }
+      .tree-top {
+        grid-column: 1/-1;
+        justify-self: center;
+        background: #f4e9d7;
+        border: 1px solid #dfc5a7;
+        padding: 12px 25px;
+        border-radius: 8px;
+      }
+      .tree-branch {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 21px;
+      }
+      .tree-branch:before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 0;
+        height: 19px;
+        width: 1px;
+        background: #b8aa96;
+      }
+      .tree-node {
+        border: 1px solid #d5c8b1;
+        border-radius: 8px;
+        padding: 12px 7px;
+        font-weight: 650;
+        line-height: 1.45;
+      }
+      .tree-node .small {
+        display: block;
+        font-weight: 400;
+      }
+      .rootless-options {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 7px;
+      }
+      .rootless-options .tree-node {
+        font-size: 0.88rem;
+      }
+      .flow {
+        display: grid;
+        gap: 10px;
+        margin: 19px 0;
+      }
+      .flow-row {
+        display: grid;
+        grid-template-columns: 1fr 22px minmax(115px, 0.35fr);
+        gap: 10px;
+        align-items: stretch;
+      }
+      .flow-source,
+      .flow-result {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px;
+        display: flex;
+        align-items: center;
+      }
+      .flow-source {
+        flex-direction: column;
+        align-items: flex-start;
+        background: #f9f6ef;
+        justify-content: center;
+      }
+      .flow-result {
+        justify-content: center;
+        text-align: center;
+        font-weight: 700;
+      }
+      .arrow {
+        align-self: center;
+        text-align: center;
+        color: var(--muted);
+        font-size: 1.25rem;
+      }
+      .bar {
+        display: flex;
+        height: 20px;
+        border-radius: 6px;
+        overflow: hidden;
+        margin: 20px 0 12px;
+      }
+      .bar span {
+        display: block;
+      }
+      .legend {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px 16px;
+      }
+      .legend div {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .swatch {
+        width: 12px;
+        height: 12px;
+        border-radius: 3px;
+        flex: none;
+      }
+      .status-yes {
+        color: var(--green);
+        font-weight: 700;
+      }
+      .status-no {
+        color: var(--muted);
+      }
+      .split {
+        display: grid;
+        grid-template-columns: 0.85fr 1.3fr;
+        gap: 16px;
+        align-items: start;
+      }
+      .split > div {
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 18px;
+      }
+      .split h3 {
+        margin: 0 0 10px;
+      }
+      .split .table-scroll {
+        margin-bottom: 0;
+      }
+      .references li {
+        margin: 12px 0;
+      }
+      .back-top {
+        position: fixed;
+        right: 23px;
+        bottom: 23px;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        background: var(--accent);
+        color: white;
+        font-size: 23px;
+        text-decoration: none;
+        box-shadow: 0 3px 13px #3b220d30;
+        z-index: 1;
+      }
+      .footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+        padding: 10px 0 0;
+      }
+      @media (max-width: 650px) {
+        main {
+          padding: 14px 12px 60px;
+        }
+        .hero {
+          padding: 24px 20px;
+        }
+        .toc {
+          padding: 18px 20px;
+        }
+        .toc ol {
+          columns: 1;
+        }
+        section {
+          padding: 23px 18px;
+        }
+        h2 {
+          font-size: 1.32rem;
+        }
+        .root-grid,
+        .split {
+          grid-template-columns: 1fr;
+        }
+        .type-body,
+        .type-heading {
+          padding: 17px;
+        }
+        .tree {
+          grid-template-columns: 1fr;
+        }
+        .tree-branch {
+          padding-top: 8px;
+        }
+        .tree-branch:before {
+          height: 7px;
+        }
+        .tree-top {
+          justify-self: stretch;
+        }
+        .rootless-options {
+          grid-template-columns: 1fr 1fr;
+        }
+        th,
+        td {
+          padding: 10px 12px;
+        }
+        .comparison {
+          min-width: 600px;
+        }
+        .legend {
+          grid-template-columns: 1fr;
+        }
+        .flow-row {
+          grid-template-columns: 1fr 18px 105px;
+          gap: 5px;
+        }
+        .flow-source,
+        .flow-result {
+          padding: 9px;
+          font-size: 0.9rem;
+        }
+        .back-top {
+          right: 13px;
+          bottom: 13px;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+          font-size: 11pt;
+        }
+        main {
+          max-width: none;
+          margin: 0;
+          padding: 0;
+        }
+        .hero,
+        section,
+        .toc {
+          border-color: #aaa;
+          box-shadow: none;
+          background: white;
+        }
+        .back-top {
+          display: none;
+        }
+        .table-scroll {
+          overflow: visible;
+        }
+        .type-heading,
+        .root-card,
+        .flow-result,
+        .tree-node,
+        .bar {
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+        .type,
+        .root-card,
+        tr,
+        .flow-row {
+          break-inside: avoid;
+        }
+        .toc ol {
+          columns: 2;
+        }
+        h2,
+        h3 {
+          break-after: avoid;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      /* Desktop study layout with an in-view table of contents. */
+      @media (min-width: 901px) {
+        main {
+          max-width: 1320px;
+          padding-left: 24px;
+          padding-right: 24px;
+        }
+        .page-layout {
+          display: grid;
+          grid-template-columns: minmax(205px, 245px) minmax(0, 1fr);
+          gap: 22px;
+          align-items: start;
+          margin-top: 22px;
+        }
+        .toc {
+          position: sticky;
+          top: 24px;
+          margin: 0;
+          max-height: calc(100vh - 48px);
+          overflow: auto;
+          padding: 21px 20px;
+          scrollbar-width: thin;
+        }
+        .toc ol {
+          columns: 1;
+          padding-left: 19px;
+        }
+        .toc li {
+          margin: 9px 0;
+          line-height: 1.5;
+        }
+        .toc a {
+          display: block;
+          padding: 2px 0;
+        }
+        .study-content {
+          min-width: 0;
+        }
+        .study-content > section:first-child {
+          margin-top: 0;
+        }
+      }
+      @media (max-width: 900px) {
+        .toc {
+          position: static;
+        }
+      }
+      @media print {
+        .page-layout {
+          display: block;
+          margin-top: 0;
+        }
+        .toc {
+          position: static;
+          max-height: none;
+          overflow: visible;
+          margin: 22px 0;
+        }
+        .toc ol {
+          columns: 2;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <main>
+      <header class="hero">
+        <p class="eyebrow">Theravāda Buddhism · Vi Diệu Pháp</p>
+        <h1>Classification of Beings (Puggala)</h1>
+        <p class="subtitle">
+          Phân loại chúng sinh theo Vi Diệu Pháp — Khổ vô nhân, Lạc vô nhân, Nhị
+          nhân, and Tam nhân.
+        </p>
+      </header>
+      <div class="page-layout">
+        <nav class="toc" aria-label="Contents">
+          <h2>Contents</h2>
+          <ol>
+            <li><a href="#overview">General overview</a></li>
+            <li><a href="#roots">Six roots (Lục nhân)</a></li>
+            <li><a href="#types">Four types of beings</a></li>
+            <li><a href="#comparison">Comparison table</a></li>
+            <li><a href="#kamma">Kamma and rebirth</a></li>
+            <li><a href="#cittas">19 rebirth-consciousnesses</a></li>
+            <li><a href="#twelve">12 types of individuals</a></li>
+            <li><a href="#principles">Key principles</a></li>
+            <li><a href="#terminology">Terminology</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+        <div class="study-content">
+          <section id="overview">
+            <h2>1. General overview</h2>
+            <p>
+              In Theravāda Abhidhamma, individuals (<em>puggala</em>) may be
+              classified according to the roots (<em>hetu</em>) accompanying
+              their rebirth-linking consciousness (<em>paṭisandhi-citta</em> —
+              tâm tục sinh).
+            </p>
+            <p>
+              The four fundamental categories of ordinary individuals (<em
+                >puthujjana</em
+              >
+              — phàm nhân) are:
+            </p>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Vietnamese</th>
+                    <th>Pāli</th>
+                    <th>English</th>
+                    <th>Roots</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Khổ vô nhân</strong></td>
+                    <td>Duggati-ahetuka</td>
+                    <td>Woeful rootless being</td>
+                    <td>0</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lạc vô nhân</strong></td>
+                    <td>Sugati-ahetuka</td>
+                    <td>Fortunate rootless being</td>
+                    <td>0</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Nhị nhân</strong></td>
+                    <td>Dvihetuka</td>
+                    <td>Two-rooted being</td>
+                    <td>2</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tam nhân</strong></td>
+                    <td>Tihetuka</td>
+                    <td>Three-rooted being</td>
+                    <td>3</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="note">
+              <strong>Key distinction:</strong> This classification concerns the
+              roots of rebirth-consciousness, not every citta arising during an
+              individual's life.
+            </div>
+          </section>
+          <section id="roots">
+            <h2>2. Understanding the six roots (Lục nhân — Hetu)</h2>
+            <p>
+              A root (<em>hetu</em>) is a mental factor that provides a
+              foundation for associated consciousness and mental factors.
+            </p>
+            <div class="root-grid">
+              <div class="root-card bad">
+                <h3>
+                  Three unwholesome roots<br /><span class="small"
+                    >Ba nhân bất thiện</span
+                  >
+                </h3>
+                <dl>
+                  <dt>Lobha — Tham</dt>
+                  <dd>Greed and attachment.</dd>
+                  <dt>Dosa — Sân</dt>
+                  <dd>Hatred and aversion.</dd>
+                  <dt>Moha — Si</dt>
+                  <dd>Delusion and ignorance.</dd>
+                </dl>
+              </div>
+              <div class="root-card good">
+                <h3>
+                  Three beautiful roots<br /><span class="small"
+                    >Ba nhân tịnh hảo</span
+                  >
+                </h3>
+                <dl>
+                  <dt>Alobha — Vô tham</dt>
+                  <dd>Non-greed and generosity.</dd>
+                  <dt>Adosa — Vô sân</dt>
+                  <dd>Non-hatred and loving-kindness.</dd>
+                  <dt>Amoha — Vô si</dt>
+                  <dd>Non-delusion and wisdom.</dd>
+                </dl>
+              </div>
+            </div>
+            <p>
+              Rebirth-consciousness is resultant (<em>vipāka</em>), not itself a
+              wholesome or unwholesome action. In this classification, the roots
+              that can accompany rebirth-consciousness are the three beautiful
+              roots.
+            </p>
+            <div class="note">
+              <strong>Ahetuka (vô nhân)</strong> means that none of the six root
+              mental factors accompanies a specific citta. It does not mean that
+              the citta arises without causes and conditions.
+            </div>
+          </section>
+          <section id="types">
+            <h2>3. Four types of beings</h2>
+            <div
+              class="tree"
+              aria-label="Rebirth-consciousness divided into rootless, two-rooted, and three-rooted beings"
+            >
+              <div class="tree-top">
+                <strong>Paṭisandhi-citta</strong><br /><span class="small"
+                  >Tâm tục sinh</span
+                >
+              </div>
+              <div class="tree-branch">
+                <div class="tree-node gold">
+                  Ahetuka<span class="small">0 roots</span>
+                </div>
+                <div class="rootless-options">
+                  <div class="tree-node red">
+                    Khổ vô nhân<span class="small">Duggati</span>
+                  </div>
+                  <div class="tree-node gold">
+                    Lạc vô nhân<span class="small">Sugati</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tree-branch">
+                <div class="tree-node blue">
+                  Dvihetuka<span class="small">2 roots</span>
+                </div>
+                <div class="tree-node blue">
+                  Nhị nhân<span class="small">Alobha + Adosa</span>
+                </div>
+              </div>
+              <div class="tree-branch">
+                <div class="tree-node green">
+                  Tihetuka<span class="small">3 roots</span>
+                </div>
+                <div class="tree-node green">
+                  Tam nhân<span class="small">Alobha + Adosa + Amoha</span>
+                </div>
+              </div>
+            </div>
+            <article class="type">
+              <div class="type-heading red">
+                <h3>3.1. Khổ vô nhân</h3>
+                <p>
+                  <em>Duggati-ahetuka-puggala</em> — Woeful rootless individual
+                </p>
+                <span class="tag">0 roots · Woeful destination</span>
+              </div>
+              <div class="type-body">
+                <p>
+                  <strong>Definition:</strong> A being whose rootless
+                  rebirth-consciousness arises as the result of past unwholesome
+                  kamma (<em>akusala-kamma</em>).
+                </p>
+                <h4>Rebirth-consciousness (Tâm tục sinh)</h4>
+                <p>
+                  <em>Akusala-vipāka upekkhā-sahagata santīraṇa-citta</em> — Tâm
+                  quan sát quả bất thiện thọ xả.
+                </p>
+                <h4>Planes of existence — Four woeful realms (Apāya)</h4>
+                <div class="realm-grid">
+                  <div class="realm">
+                    <strong>Niraya</strong><br />Địa ngục — Hell realm
+                  </div>
+                  <div class="realm">
+                    <strong>Tiracchānayoni</strong><br />Súc sinh — Animal realm
+                  </div>
+                  <div class="realm">
+                    <strong>Pettivisaya</strong><br />Ngạ quỷ — Hungry ghost
+                    realm
+                  </div>
+                  <div class="realm">
+                    <strong>Asurakāya</strong><br />A-tu-la — Woeful asura realm
+                  </div>
+                </div>
+                <h4>Characteristics</h4>
+                <ul>
+                  <li>No roots accompany rebirth-consciousness.</li>
+                  <li>Rebirth results from unwholesome kamma.</li>
+                  <li>
+                    Wholesome cittas may still arise in the course of life.
+                  </li>
+                  <li>
+                    Cannot attain absorption (jhāna) or supramundane paths and
+                    fruits (Magga and Phala) during that existence under the
+                    traditional Abhidhamma model.
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="type">
+              <div class="type-heading gold">
+                <h3>3.2. Lạc vô nhân</h3>
+                <p>
+                  <em>Sugati-ahetuka-puggala</em> — Fortunate rootless
+                  individual
+                </p>
+                <span class="tag">0 roots · Fortunate destination</span>
+              </div>
+              <div class="type-body">
+                <p>
+                  <strong>Definition:</strong> A being whose rootless
+                  rebirth-consciousness arises as the result of relatively weak
+                  wholesome kamma (<em>kusala-kamma</em>).
+                </p>
+                <h4>Rebirth-consciousness (Tâm tục sinh)</h4>
+                <p>
+                  <em
+                    >Kusala-vipāka ahetuka upekkhā-sahagata santīraṇa-citta</em
+                  >
+                  — Tâm quan sát quả thiện vô nhân thọ xả.
+                </p>
+                <h4>Planes of existence</h4>
+                <ul>
+                  <li>Human realm (<em>manussa-loka</em> — cõi người).</li>
+                  <li>
+                    Certain lower celestial beings associated with the realm of
+                    the Four Great Kings (<em>Cātummahārājika</em>).
+                  </li>
+                </ul>
+                <h4>Characteristics</h4>
+                <ul>
+                  <li>No roots accompany rebirth-consciousness.</li>
+                  <li>
+                    Rebirth is the result of wholesome rather than unwholesome
+                    kamma.
+                  </li>
+                  <li>
+                    Wholesome actions and the cultivation of merit remain
+                    possible.
+                  </li>
+                  <li>
+                    Cannot attain full jhāna, Magga, or Phala during that
+                    existence in the traditional model.
+                  </li>
+                </ul>
+                <div class="note">
+                  Traditional commentaries sometimes discuss congenital
+                  impairments in relation to this category. Disability is not a
+                  reliable means of determining another person's kamma,
+                  rebirth-consciousness, wisdom, or spiritual worth.
+                </div>
+                <p>
+                  <strong>Distinction from Khổ vô nhân:</strong> Both are
+                  rootless, but the kamma producing rebirth is different.
+                </p>
+              </div>
+            </article>
+            <article class="type">
+              <div class="type-heading blue">
+                <h3>3.3. Nhị nhân</h3>
+                <p><em>Dvihetuka-puggala</em> — Two-rooted individual</p>
+                <span class="tag">2 roots · Fortunate destination</span>
+              </div>
+              <div class="type-body">
+                <p>
+                  <strong>Definition:</strong> A being whose
+                  rebirth-consciousness is accompanied by non-greed and
+                  non-hatred, but not wisdom.
+                </p>
+                <div class="table-scroll">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Root</th>
+                        <th>Present at rebirth</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Alobha — Vô tham</td>
+                        <td class="status-yes">Yes</td>
+                      </tr>
+                      <tr>
+                        <td>Adosa — Vô sân</td>
+                        <td class="status-yes">Yes</td>
+                      </tr>
+                      <tr>
+                        <td>Amoha — Vô si</td>
+                        <td class="status-no">No</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <h4>Rebirth-consciousness (Tâm tục sinh)</h4>
+                <p>
+                  One of the four <em>ñāṇa-vippayutta mahāvipāka-cittas</em> —
+                  Tâm đại quả ly trí.
+                </p>
+                <h4>Planes of existence</h4>
+                <ul>
+                  <li>Human realm.</li>
+                  <li>
+                    Six sense-sphere celestial realms (within
+                    <em>kāma-sugati</em>).
+                  </li>
+                </ul>
+                <h4>Characteristics</h4>
+                <ul>
+                  <li>
+                    Can practise generosity, morality, and wholesome mental
+                    development.
+                  </li>
+                  <li>May study and understand the Dhamma.</li>
+                  <li>Wisdom may accompany later wholesome cittas.</li>
+                  <li>
+                    Cannot attain full jhāna or supramundane paths and fruits
+                    during that existence under the traditional model.
+                  </li>
+                </ul>
+                <div class="note">
+                  The absence of wisdom in rebirth-consciousness does not mean
+                  an individual is incapable of learning, understanding, or
+                  intelligent thought.
+                </div>
+              </div>
+            </article>
+            <article class="type">
+              <div class="type-heading green">
+                <h3>3.4. Tam nhân</h3>
+                <p><em>Tihetuka-puggala</em> — Three-rooted individual</p>
+                <span class="tag">3 roots · Fortunate destination</span>
+              </div>
+              <div class="type-body">
+                <p>
+                  <strong>Definition:</strong> A being whose
+                  rebirth-consciousness is accompanied by all three beautiful
+                  roots.
+                </p>
+                <div class="table-scroll">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Root</th>
+                        <th>Present at rebirth</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Alobha — Vô tham</td>
+                        <td class="status-yes">Yes</td>
+                      </tr>
+                      <tr>
+                        <td>Adosa — Vô sân</td>
+                        <td class="status-yes">Yes</td>
+                      </tr>
+                      <tr>
+                        <td>Amoha — Vô si</td>
+                        <td class="status-yes">Yes</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <h4>Rebirth-consciousness (Tâm tục sinh)</h4>
+                <ul>
+                  <li>
+                    <em>Ñāṇa-sampayutta mahāvipāka-citta</em> — Tâm đại quả hợp
+                    trí; or
+                  </li>
+                  <li>Fine-material or immaterial resultant consciousness.</li>
+                </ul>
+                <h4>Planes of existence</h4>
+                <ul>
+                  <li>Human realm.</li>
+                  <li>Sense-sphere celestial realms.</li>
+                  <li>Fine-material Brahmā realms with consciousness.</li>
+                  <li>Immaterial Brahmā realms.</li>
+                </ul>
+                <h4>Characteristics</h4>
+                <ul>
+                  <li>
+                    Possesses the root conditions necessary for higher spiritual
+                    attainments.
+                  </li>
+                  <li>Potential to develop jhāna (thiền định).</li>
+                  <li>Potential to realize Magga (Đạo) and Phala (Quả).</li>
+                  <li>
+                    Potential to attain enlightenment given the other necessary
+                    conditions.
+                  </li>
+                </ul>
+                <div class="note">
+                  Three-rooted rebirth is a necessary foundation for these
+                  higher attainments, not a guarantee of wisdom, virtue, or
+                  enlightenment.
+                </div>
+              </div>
+            </article>
+          </section>
+          <section id="comparison">
+            <h2>4. Comparison of the four types</h2>
+            <div class="table-scroll">
+              <table class="comparison">
+                <thead>
+                  <tr>
+                    <th>Characteristic</th>
+                    <th class="center">Khổ vô nhân</th>
+                    <th class="center">Lạc vô nhân</th>
+                    <th class="center">Nhị nhân</th>
+                    <th class="center">Tam nhân</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Number of roots</td>
+                    <td class="center">0</td>
+                    <td class="center">0</td>
+                    <td class="center">2</td>
+                    <td class="center">3</td>
+                  </tr>
+                  <tr>
+                    <td>Alobha — Vô tham</td>
+                    <td class="center">No</td>
+                    <td class="center">No</td>
+                    <td class="center status-yes">Yes</td>
+                    <td class="center status-yes">Yes</td>
+                  </tr>
+                  <tr>
+                    <td>Adosa — Vô sân</td>
+                    <td class="center">No</td>
+                    <td class="center">No</td>
+                    <td class="center status-yes">Yes</td>
+                    <td class="center status-yes">Yes</td>
+                  </tr>
+                  <tr>
+                    <td>Amoha — Vô si</td>
+                    <td class="center">No</td>
+                    <td class="center">No</td>
+                    <td class="center">No</td>
+                    <td class="center status-yes">Yes</td>
+                  </tr>
+                  <tr>
+                    <td>Fortunate rebirth</td>
+                    <td class="center">No</td>
+                    <td class="center status-yes">Yes</td>
+                    <td class="center status-yes">Yes</td>
+                    <td class="center status-yes">Yes</td>
+                  </tr>
+                  <tr>
+                    <td>Can perform wholesome actions</td>
+                    <td class="center status-yes">Yes</td>
+                    <td class="center status-yes">Yes</td>
+                    <td class="center status-yes">Yes</td>
+                    <td class="center status-yes">Yes</td>
+                  </tr>
+                  <tr>
+                    <td>Potential to attain jhāna</td>
+                    <td class="center">No</td>
+                    <td class="center">No</td>
+                    <td class="center">No</td>
+                    <td class="center status-yes">Yes</td>
+                  </tr>
+                  <tr>
+                    <td>Potential to attain Magga and Phala</td>
+                    <td class="center">No</td>
+                    <td class="center">No</td>
+                    <td class="center">No</td>
+                    <td class="center status-yes">Yes</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="small">
+              The first four rows concern only the roots of
+              rebirth-consciousness. The final three rows describe potential
+              during that existence according to the traditional Abhidhamma
+              system.
+            </p>
+          </section>
+          <section id="kamma">
+            <h2>5. Kamma producing the four types of rebirth</h2>
+            <p>
+              The <em>Abhidhammattha Saṅgaha</em> distinguishes sense-sphere
+              wholesome kamma producing rebirth by its accompanying roots and
+              its grade.
+            </p>
+            <div class="flow">
+              <div class="flow-row">
+                <div class="flow-source">
+                  <strong>Rebirth-producing unwholesome kamma</strong
+                  ><span class="small">Nghiệp bất thiện</span>
+                </div>
+                <span class="arrow" aria-hidden="true">→</span>
+                <div class="flow-result red">Khổ vô nhân</div>
+              </div>
+              <div class="flow-row">
+                <div class="flow-source">
+                  <strong>Inferior two-rooted wholesome kamma</strong
+                  ><span class="small">Nghiệp thiện nhị nhân bậc thấp</span>
+                </div>
+                <span class="arrow" aria-hidden="true">→</span>
+                <div class="flow-result gold">Lạc vô nhân</div>
+              </div>
+              <div class="flow-row">
+                <div class="flow-source">
+                  <strong
+                    >Superior two-rooted or inferior three-rooted wholesome
+                    kamma</strong
+                  ><span class="small"
+                    >Thiện nhị nhân bậc cao hoặc tam nhân bậc thấp</span
+                  >
+                </div>
+                <span class="arrow" aria-hidden="true">→</span>
+                <div class="flow-result blue">Nhị nhân</div>
+              </div>
+              <div class="flow-row">
+                <div class="flow-source">
+                  <strong>Superior three-rooted wholesome kamma</strong
+                  ><span class="small">Nghiệp thiện tam nhân bậc cao</span>
+                </div>
+                <span class="arrow" aria-hidden="true">→</span>
+                <div class="flow-result green">Tam nhân</div>
+              </div>
+            </div>
+            <p><strong>Ukkaṭṭha:</strong> Superior grade of wholesome kamma.</p>
+            <p><strong>Omaka:</strong> Inferior grade of wholesome kamma.</p>
+            <p>
+              The distinction includes the quality of mental states surrounding
+              an action, including those that precede and follow it. Jhāna kamma
+              can also produce three-rooted resultant rebirth-consciousness in
+              the fine-material and immaterial realms.
+            </p>
+          </section>
+          <section id="cittas">
+            <h2>6. Relationship to the 19 rebirth-consciousnesses</h2>
+            <p>
+              Of the 89 types of consciousness (<em>citta</em>), 19 can perform
+              the function of rebirth-linking.
+            </p>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Type of individual</th>
+                    <th>Rebirth-consciousness</th>
+                    <th>Number</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Khổ vô nhân</td>
+                    <td>
+                      Rootless unwholesome-resultant investigating consciousness
+                    </td>
+                    <td>1</td>
+                  </tr>
+                  <tr>
+                    <td>Lạc vô nhân</td>
+                    <td>
+                      Rootless wholesome-resultant investigating consciousness
+                    </td>
+                    <td>1</td>
+                  </tr>
+                  <tr>
+                    <td>Nhị nhân</td>
+                    <td>
+                      Great resultant consciousness dissociated from wisdom
+                    </td>
+                    <td>4</td>
+                  </tr>
+                  <tr>
+                    <td>Tam nhân</td>
+                    <td>
+                      Great resultant consciousness associated with wisdom
+                    </td>
+                    <td>4</td>
+                  </tr>
+                  <tr>
+                    <td>Tam nhân</td>
+                    <td>Fine-material resultant consciousness</td>
+                    <td>5</td>
+                  </tr>
+                  <tr>
+                    <td>Tam nhân</td>
+                    <td>Immaterial resultant consciousness</td>
+                    <td>4</td>
+                  </tr>
+                  <tr>
+                    <td colspan="2"><strong>Total</strong></td>
+                    <td><strong>19</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div
+              class="bar"
+              role="img"
+              aria-label="One woeful rootless, one fortunate rootless, four two-rooted, and thirteen three-rooted types of rebirth-consciousness"
+            >
+              <span style="width: 5.263%; background: #994841"></span
+              ><span style="width: 5.263%; background: #bb841e"></span
+              ><span style="width: 21.053%; background: #365d8c"></span
+              ><span style="width: 68.421%; background: #336b51"></span>
+            </div>
+            <div class="legend">
+              <div>
+                <span class="swatch" style="background: #994841"></span>Khổ vô
+                nhân — 1
+              </div>
+              <div>
+                <span class="swatch" style="background: #bb841e"></span>Lạc vô
+                nhân — 1
+              </div>
+              <div>
+                <span class="swatch" style="background: #365d8c"></span>Nhị nhân
+                — 4
+              </div>
+              <div>
+                <span class="swatch" style="background: #336b51"></span>Tam nhân
+                — 13
+              </div>
+            </div>
+            <h3>Three functions (Kicca)</h3>
+            <ul>
+              <li>
+                <strong>Paṭisandhi-citta — Tâm tục sinh:</strong>
+                Rebirth-linking consciousness.
+              </li>
+              <li>
+                <strong>Bhavaṅga-citta — Tâm hộ kiếp:</strong> Life-continuum
+                consciousness.
+              </li>
+              <li>
+                <strong>Cuti-citta — Tâm tử:</strong> Death consciousness.
+              </li>
+            </ul>
+            <p>
+              These three functions are performed by cittas of the same type in
+              a given conscious existence.
+            </p>
+            <div class="note">
+              <strong>Special exception:</strong> Non-percipient beings (<em
+                >asaññasatta</em
+              >
+              — chúng sinh vô tưởng) undergo material rebirth without
+              rebirth-consciousness.
+            </div>
+          </section>
+          <section id="twelve">
+            <h2>7. Expanded classification: 12 types of individuals</h2>
+            <p>
+              <em>Dvādasa-puggala</em> — Thập nhị hạng người. The four ordinary
+              categories can be combined with the eight noble individuals in
+              this traditional classification.
+            </p>
+            <div class="split">
+              <div>
+                <h3>Four ordinary individuals</h3>
+                <p class="small">Bốn hạng phàm nhân — Puthujjana</p>
+                <ol>
+                  <li>Khổ vô nhân</li>
+                  <li>Lạc vô nhân</li>
+                  <li>Nhị nhân</li>
+                  <li>Tam nhân phàm</li>
+                </ol>
+              </div>
+              <div class="good">
+                <h3>Eight noble individuals</h3>
+                <p class="small">Tám hạng Thánh nhân — Ariya-puggala</p>
+                <div class="table-scroll">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Stage</th>
+                        <th>Path (Magga)</th>
+                        <th>Fruit (Phala)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>
+                          Tu-đà-hoàn<br /><span class="small">Sotāpanna</span>
+                        </td>
+                        <td>Nhập lưu Đạo</td>
+                        <td>Nhập lưu Quả</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          Tư-đà-hàm<br /><span class="small">Sakadāgāmī</span>
+                        </td>
+                        <td>Nhất lai Đạo</td>
+                        <td>Nhất lai Quả</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          A-na-hàm<br /><span class="small">Anāgāmī</span>
+                        </td>
+                        <td>Bất lai Đạo</td>
+                        <td>Bất lai Quả</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          A-la-hán<br /><span class="small">Arahant</span>
+                        </td>
+                        <td>A-la-hán Đạo</td>
+                        <td>A-la-hán Quả</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <p>
+              In this classification all eight noble individuals are
+              three-rooted, but three-rooted individuals can also be ordinary
+              worldlings.
+            </p>
+            <div class="note">
+              <strong
+                >12 individuals = 2 rootless + 1 two-rooted + 9
+                three-rooted</strong
+              >
+              (one ordinary and eight noble).
+            </div>
+          </section>
+          <section id="principles">
+            <h2>8. Key principles</h2>
+            <ul>
+              <li>
+                <strong>Vô nhân does not mean vô nghiệp:</strong> Rootless
+                consciousness is still conditioned.
+              </li>
+              <li>
+                <strong>No one-rooted rebirth-consciousness:</strong> One-rooted
+                cittas exist, but they cannot perform the rebirth-linking
+                function.
+              </li>
+              <li>
+                <strong>Rebirth-consciousness is resultant (vipāka):</strong> It
+                is a result of past kamma, not a fresh wholesome or unwholesome
+                action.
+              </li>
+              <li>
+                <strong
+                  >Rebirth roots do not determine every later citta:</strong
+                >
+                A rootless or two-rooted individual may still experience
+                wholesome consciousness.
+              </li>
+              <li>
+                <strong>The classification is not permanent:</strong> A being
+                may experience a different type of rebirth in a future
+                existence.
+              </li>
+              <li>
+                <strong>Tam nhân is not synonymous with Thánh nhân:</strong>
+                Three-rooted individuals still require the cultivation of the
+                necessary conditions for realization of the Dhamma.
+              </li>
+            </ul>
+          </section>
+          <section id="terminology">
+            <h2>9. Key terminology</h2>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Vietnamese</th>
+                    <th>Pāli</th>
+                    <th>English</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Nhân</td>
+                    <td>Hetu</td>
+                    <td>Root</td>
+                  </tr>
+                  <tr>
+                    <td>Vô nhân</td>
+                    <td>Ahetuka</td>
+                    <td>Rootless</td>
+                  </tr>
+                  <tr>
+                    <td>Hữu nhân</td>
+                    <td>Sahetuka</td>
+                    <td>Rooted</td>
+                  </tr>
+                  <tr>
+                    <td>Thiện thú</td>
+                    <td>Sugati</td>
+                    <td>Fortunate destination</td>
+                  </tr>
+                  <tr>
+                    <td>Ác thú</td>
+                    <td>Duggati</td>
+                    <td>Woeful destination</td>
+                  </tr>
+                  <tr>
+                    <td>Chúng sinh</td>
+                    <td>Satta</td>
+                    <td>Being</td>
+                  </tr>
+                  <tr>
+                    <td>Hạng người</td>
+                    <td>Puggala</td>
+                    <td>Individual</td>
+                  </tr>
+                  <tr>
+                    <td>Phàm nhân</td>
+                    <td>Puthujjana</td>
+                    <td>Worldling</td>
+                  </tr>
+                  <tr>
+                    <td>Thánh nhân</td>
+                    <td>Ariya-puggala</td>
+                    <td>Noble individual</td>
+                  </tr>
+                  <tr>
+                    <td>Tâm tục sinh</td>
+                    <td>Paṭisandhi-citta</td>
+                    <td>Rebirth-linking consciousness</td>
+                  </tr>
+                  <tr>
+                    <td>Tâm hợp trí</td>
+                    <td>Ñāṇa-sampayutta</td>
+                    <td>Consciousness associated with knowledge</td>
+                  </tr>
+                  <tr>
+                    <td>Tâm ly trí</td>
+                    <td>Ñāṇa-vippayutta</td>
+                    <td>Consciousness dissociated from knowledge</td>
+                  </tr>
+                  <tr>
+                    <td>Nghiệp</td>
+                    <td>Kamma</td>
+                    <td>Volitional action</td>
+                  </tr>
+                  <tr>
+                    <td>Quả</td>
+                    <td>Vipāka</td>
+                    <td>Karmic result</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <section id="references" class="references">
+            <h2>10. References</h2>
+            <ol>
+              <li>
+                Ācariya Anuruddha, <em>Abhidhammattha Saṅgaha</em>, Chapters IV
+                and V. Analysis by individuals; rebirth and the roots.
+              </li>
+              <li>
+                Bhikkhu Bodhi (ed.),
+                <a
+                  href="https://ibc-elibrary.thanhsiang.org/files/public/Comprehensive%20Manual%20of%20Abhidhamma.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><em>A Comprehensive Manual of Abhidhamma</em></a
+                >, Chapter IV §24, Chapter V §29.
+              </li>
+              <li>
+                Sayadaw U Sīlānanda,
+                <a
+                  href="https://www.piandeiciliegi.it/images/docs-pdf/U_Silananda-Handbook_of_Abhidhamma_Studies_-_Vol_2.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><em>Handbook of Abhidhamma Studies, Volume II</em></a
+                >, Chapter IV.
+              </li>
+              <li>
+                Ashin Janakābhivaṃsa,
+                <a
+                  href="https://www.lotuslibrary.com/wp-content/uploads/2024/05/1768-abhidhamma_in_daily_life-janakabhivamsa.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><em>Abhidhamma in Daily Life</em></a
+                >, the four types of individuals.
+              </li>
+            </ol>
+          </section>
+        </div>
+      </div>
+      <p class="footer">Theravāda Buddhism · Abhidhamma Study Notes</p>
+    </main>
+    <a class="back-top" href="#top" aria-label="Back to top" title="Back to top"
+      >↑</a
+    >
+  </body>
+</html>
